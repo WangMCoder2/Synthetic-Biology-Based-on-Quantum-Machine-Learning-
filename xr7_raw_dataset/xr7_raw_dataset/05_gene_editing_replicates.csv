@@ -1,0 +1,181 @@
+replicate_id,gene_target,editing_efficiency_pct,mrna_expression_au,protein_activity_u_mg,wild_type_baseline_u_mg,transformed_strain_improvement_pct,functional_verification_method,interaction_strength_nM
+GE_RbcL_01,RbcL,87.279,137.99,29.732,9.508,212.705,Enzyme activity mechanics,
+GE_RbcL_02,RbcL,93.071,123.857,32.205,9.911,224.942,Enzyme activity mechanics,
+GE_RbcL_03,RbcL,89.277,126.403,33.681,10.222,229.495,Enzyme activity mechanics,
+GE_RbcL_04,RbcL,89.062,140.102,31.794,10.893,191.876,Enzyme activity mechanics,
+GE_RbcL_05,RbcL,87.737,141.012,30.579,11.094,175.635,Enzyme activity mechanics,
+GE_RbcL_06,RbcL,85.693,153.808,34.221,11.014,210.705,Enzyme activity mechanics,
+GE_RbcL_07,RbcL,85.172,141.946,33.843,9.855,243.409,Enzyme activity mechanics,
+GE_RbcL_08,RbcL,88.316,129.256,31.006,10.517,194.818,Enzyme activity mechanics,
+GE_RbcL_09,RbcL,87.86,143.347,29.409,8.799,234.231,Enzyme activity mechanics,
+GE_RbcL_10,RbcL,88.072,145.408,32.577,10.544,208.962,Enzyme activity mechanics,
+GE_RbcL_11,RbcL,85.47,124.855,37.185,9.134,307.105,Enzyme activity mechanics,
+GE_RbcL_12,RbcL,83.632,134.84,31.935,9.883,223.131,Enzyme activity mechanics,
+GE_RbcL_13,RbcL,82.471,140.714,27.366,9.54,186.855,Enzyme activity mechanics,
+GE_RbcL_14,RbcL,89.866,139.271,33.042,10.014,229.958,Enzyme activity mechanics,
+GE_RbcL_15,RbcL,89.426,135.237,33.945,9.622,252.785,Enzyme activity mechanics,
+GE_RbcL_16,RbcL,86.757,141.569,31.052,10.776,188.159,Enzyme activity mechanics,
+GE_RbcL_17,RbcL,87.34,138.104,34.917,9.788,256.733,Enzyme activity mechanics,
+GE_RbcL_18,RbcL,87.077,134.364,28.78,10.434,175.829,Enzyme activity mechanics,
+GE_RbcL_19,RbcL,84.063,145.187,37.527,11.259,233.307,Enzyme activity mechanics,
+GE_RbcL_20,RbcL,88.852,138.848,35.253,9.422,274.156,Enzyme activity mechanics,
+GE_RbcL_21,RbcL,86.679,143.077,37.083,10.814,242.917,Enzyme activity mechanics,
+GE_RbcL_22,RbcL,86.636,140.819,33.59,9.418,256.657,Enzyme activity mechanics,
+GE_RbcL_23,RbcL,86.565,133.938,29.758,8.844,236.477,Enzyme activity mechanics,
+GE_RbcL_24,RbcL,89.508,143.836,34.414,10.371,231.829,Enzyme activity mechanics,
+GE_RbcL_25,RbcL,88.789,132.428,34.762,10.022,246.857,Enzyme activity mechanics,
+GE_RbcL_26,RbcL,92.377,146.216,32.65,11.519,183.445,Enzyme activity mechanics,
+GE_RbcL_27,RbcL,88.659,134.431,29.858,10.171,193.56,Enzyme activity mechanics,
+GE_RbcL_28,RbcL,84.784,137.463,35.172,9.593,266.642,Enzyme activity mechanics,
+GE_RbcL_29,RbcL,85.813,157.474,31.633,10.086,213.633,Enzyme activity mechanics,
+GE_RbcL_30,RbcL,88.133,132.954,32.541,11.034,194.916,Enzyme activity mechanics,
+GE_RbcL_31,RbcL,85.118,134.293,32.046,9.662,231.67,Enzyme activity mechanics,
+GE_RbcL_32,RbcL,86.595,126.468,29.956,11.78,154.295,Enzyme activity mechanics,
+GE_RbcL_33,RbcL,86.806,141.921,35.799,10.387,244.652,Enzyme activity mechanics,
+GE_RbcL_34,RbcL,85.47,139.502,35.554,10.613,235.004,Enzyme activity mechanics,
+GE_RbcL_35,RbcL,87.691,143.503,31.577,10.442,202.404,Enzyme activity mechanics,
+GE_RbcL_36,RbcL,86.682,141.559,30.757,10.213,201.155,Enzyme activity mechanics,
+GE_CsoS2_01,CsoS2,83.585,79.906,24.785,6.748,267.294,Immunoblotting,
+GE_CsoS2_02,CsoS2,81.395,72.584,22.997,6.735,241.455,Immunoblotting,
+GE_CsoS2_03,CsoS2,80.436,74.27,27.712,6.338,337.236,Immunoblotting,
+GE_CsoS2_04,CsoS2,80.12,68.504,24.225,6.951,248.511,Immunoblotting,
+GE_CsoS2_05,CsoS2,81.026,82.734,24.256,6.566,269.418,Immunoblotting,
+GE_CsoS2_06,CsoS2,81.283,74.099,23.842,7.271,227.905,Immunoblotting,
+GE_CsoS2_07,CsoS2,81.957,77.147,23.739,7.24,227.887,Immunoblotting,
+GE_CsoS2_08,CsoS2,83.408,74.302,25.397,6.703,278.89,Immunoblotting,
+GE_CsoS2_09,CsoS2,79.183,76.875,27.418,6.058,352.592,Immunoblotting,
+GE_CsoS2_10,CsoS2,84.721,75.626,22.88,6.909,231.162,Immunoblotting,
+GE_CsoS2_11,CsoS2,78.192,75.782,27.263,7.041,287.204,Immunoblotting,
+GE_CsoS2_12,CsoS2,80.142,75.488,24.187,6.114,295.6,Immunoblotting,
+GE_CsoS2_13,CsoS2,86.74,79.885,25.848,7.0,269.257,Immunoblotting,
+GE_CsoS2_14,CsoS2,82.056,78.31,24.732,6.521,279.267,Immunoblotting,
+GE_CsoS2_15,CsoS2,85.506,81.9,24.324,7.421,227.773,Immunoblotting,
+GE_CsoS2_16,CsoS2,83.771,72.458,26.576,6.146,332.411,Immunoblotting,
+GE_CsoS2_17,CsoS2,84.278,78.985,25.118,6.017,317.451,Immunoblotting,
+GE_CsoS2_18,CsoS2,84.922,79.714,24.634,6.3,291.016,Immunoblotting,
+GE_CsoS2_19,CsoS2,81.37,77.576,22.542,5.66,298.269,Immunoblotting,
+GE_CsoS2_20,CsoS2,85.69,76.363,24.476,6.625,269.449,Immunoblotting,
+GE_CsoS2_21,CsoS2,84.757,83.94,24.51,6.318,287.939,Immunoblotting,
+GE_CsoS2_22,CsoS2,86.269,79.66,22.844,6.587,246.804,Immunoblotting,
+GE_CsoS2_23,CsoS2,82.294,84.057,25.43,6.205,309.831,Immunoblotting,
+GE_CsoS2_24,CsoS2,77.973,76.506,24.862,6.272,296.397,Immunoblotting,
+GE_CsoS2_25,CsoS2,82.392,73.557,26.658,6.94,284.121,Immunoblotting,
+GE_CsoS2_26,CsoS2,79.494,72.199,24.522,6.315,288.314,Immunoblotting,
+GE_CsoS2_27,CsoS2,82.418,77.087,23.461,6.565,257.365,Immunoblotting,
+GE_CsoS2_28,CsoS2,76.796,73.449,26.108,6.465,303.836,Immunoblotting,
+GE_CsoS2_29,CsoS2,86.133,77.658,23.174,6.027,284.503,Immunoblotting,
+GE_CsoS2_30,CsoS2,83.269,75.988,23.143,6.192,273.756,Immunoblotting,
+GE_CsoS2_31,CsoS2,81.407,74.716,24.931,6.865,263.161,Immunoblotting,
+GE_CsoS2_32,CsoS2,82.668,76.913,26.215,5.828,349.811,Immunoblotting,
+GE_CsoS2_33,CsoS2,83.697,76.929,25.736,6.121,320.454,Immunoblotting,
+GE_CsoS2_34,CsoS2,82.818,75.894,25.485,6.253,307.564,Immunoblotting,
+GE_CsoS2_35,CsoS2,74.147,79.551,26.356,6.401,311.748,Immunoblotting,
+GE_CsoS2_36,CsoS2,79.29,74.188,26.018,6.282,314.167,Immunoblotting,
+GE_NdhF3_01,NdhF3,73.831,41.714,10.945,3.981,174.931,Respiratory chain analysis,
+GE_NdhF3_02,NdhF3,78.884,36.458,9.456,4.177,126.383,Respiratory chain analysis,
+GE_NdhF3_03,NdhF3,71.998,36.012,10.562,3.918,169.576,Respiratory chain analysis,
+GE_NdhF3_04,NdhF3,72.629,38.138,9.767,4.295,127.404,Respiratory chain analysis,
+GE_NdhF3_05,NdhF3,73.054,38.848,10.189,3.718,174.045,Respiratory chain analysis,
+GE_NdhF3_06,NdhF3,71.686,36.345,9.451,4.309,119.332,Respiratory chain analysis,
+GE_NdhF3_07,NdhF3,67.692,38.062,9.94,4.146,139.749,Respiratory chain analysis,
+GE_NdhF3_08,NdhF3,73.42,40.885,10.039,4.414,127.435,Respiratory chain analysis,
+GE_NdhF3_09,NdhF3,67.109,39.062,11.103,3.763,195.057,Respiratory chain analysis,
+GE_NdhF3_10,NdhF3,70.121,37.166,10.012,4.28,133.925,Respiratory chain analysis,
+GE_NdhF3_11,NdhF3,70.041,43.651,10.113,4.066,148.721,Respiratory chain analysis,
+GE_NdhF3_12,NdhF3,66.284,36.162,9.829,4.066,141.736,Respiratory chain analysis,
+GE_NdhF3_13,NdhF3,67.821,37.681,10.368,4.381,136.658,Respiratory chain analysis,
+GE_NdhF3_14,NdhF3,73.432,40.041,10.892,4.061,168.21,Respiratory chain analysis,
+GE_NdhF3_15,NdhF3,73.318,35.505,10.213,4.036,153.048,Respiratory chain analysis,
+GE_NdhF3_16,NdhF3,77.929,37.043,10.513,4.165,152.413,Respiratory chain analysis,
+GE_NdhF3_17,NdhF3,70.546,36.5,10.279,4.304,138.824,Respiratory chain analysis,
+GE_NdhF3_18,NdhF3,67.852,39.12,10.699,3.915,173.282,Respiratory chain analysis,
+GE_NdhF3_19,NdhF3,69.898,37.119,10.675,4.321,147.049,Respiratory chain analysis,
+GE_NdhF3_20,NdhF3,67.046,41.84,10.174,4.257,138.995,Respiratory chain analysis,
+GE_NdhF3_21,NdhF3,70.596,37.99,11.194,3.853,190.527,Respiratory chain analysis,
+GE_NdhF3_22,NdhF3,72.236,37.994,10.941,4.652,135.189,Respiratory chain analysis,
+GE_NdhF3_23,NdhF3,75.604,40.004,10.682,4.018,165.854,Respiratory chain analysis,
+GE_NdhF3_24,NdhF3,73.489,40.085,9.976,4.402,126.624,Respiratory chain analysis,
+GE_NdhF3_25,NdhF3,73.865,39.214,10.07,4.003,151.561,Respiratory chain analysis,
+GE_NdhF3_26,NdhF3,73.874,39.419,10.446,4.06,157.291,Respiratory chain analysis,
+GE_NdhF3_27,NdhF3,72.682,37.761,10.603,4.079,159.941,Respiratory chain analysis,
+GE_NdhF3_28,NdhF3,69.751,38.288,10.992,4.371,151.476,Respiratory chain analysis,
+GE_NdhF3_29,NdhF3,67.425,37.624,10.488,3.97,164.181,Respiratory chain analysis,
+GE_NdhF3_30,NdhF3,74.067,39.821,9.498,3.528,169.218,Respiratory chain analysis,
+GE_NdhF3_31,NdhF3,69.64,35.628,11.425,4.197,172.218,Respiratory chain analysis,
+GE_NdhF3_32,NdhF3,70.365,35.214,9.763,3.701,163.794,Respiratory chain analysis,
+GE_NdhF3_33,NdhF3,71.319,38.339,10.174,4.11,147.543,Respiratory chain analysis,
+GE_NdhF3_34,NdhF3,72.284,41.273,9.828,4.225,132.615,Respiratory chain analysis,
+GE_NdhF3_35,NdhF3,73.024,38.457,9.617,3.958,142.976,Respiratory chain analysis,
+GE_NdhF3_36,NdhF3,69.186,37.937,9.885,3.902,153.332,Respiratory chain analysis,
+GE_CRY1_01,CRY1,94.974,179.888,42.69,0.0,,Fluorescence resonance detection,18.434
+GE_CRY1_02,CRY1,86.888,175.764,43.34,0.0,,Fluorescence resonance detection,17.564
+GE_CRY1_03,CRY1,93.462,184.123,41.406,0.0,,Fluorescence resonance detection,16.596
+GE_CRY1_04,CRY1,89.73,185.039,41.966,0.0,,Fluorescence resonance detection,19.702
+GE_CRY1_05,CRY1,87.313,179.917,42.691,0.0,,Fluorescence resonance detection,20.392
+GE_CRY1_06,CRY1,89.243,186.659,43.381,0.0,,Fluorescence resonance detection,17.911
+GE_CRY1_07,CRY1,89.393,184.058,36.414,0.0,,Fluorescence resonance detection,18.1
+GE_CRY1_08,CRY1,90.082,175.273,37.785,0.0,,Fluorescence resonance detection,16.915
+GE_CRY1_09,CRY1,90.037,192.694,40.347,0.0,,Fluorescence resonance detection,17.907
+GE_CRY1_10,CRY1,93.129,174.448,43.042,0.0,,Fluorescence resonance detection,18.24
+GE_CRY1_11,CRY1,84.842,183.421,37.599,0.0,,Fluorescence resonance detection,20.718
+GE_CRY1_12,CRY1,91.922,184.125,43.977,0.0,,Fluorescence resonance detection,19.316
+GE_CRY1_13,CRY1,91.375,196.086,39.351,0.0,,Fluorescence resonance detection,15.317
+GE_CRY1_14,CRY1,94.534,182.867,38.452,0.0,,Fluorescence resonance detection,17.512
+GE_CRY1_15,CRY1,88.532,191.972,44.284,0.0,,Fluorescence resonance detection,18.181
+GE_CRY1_16,CRY1,92.205,189.763,41.29,0.0,,Fluorescence resonance detection,16.994
+GE_CRY1_17,CRY1,86.239,182.309,45.216,0.0,,Fluorescence resonance detection,17.964
+GE_CRY1_18,CRY1,90.83,199.654,44.158,0.0,,Fluorescence resonance detection,19.021
+GE_CRY1_19,CRY1,81.114,183.922,41.854,0.0,,Fluorescence resonance detection,17.881
+GE_CRY1_20,CRY1,87.178,181.651,44.986,0.0,,Fluorescence resonance detection,17.159
+GE_CRY1_21,CRY1,89.508,182.251,41.046,0.0,,Fluorescence resonance detection,18.277
+GE_CRY1_22,CRY1,88.681,171.493,43.076,0.0,,Fluorescence resonance detection,16.27
+GE_CRY1_23,CRY1,91.309,183.09,45.459,0.0,,Fluorescence resonance detection,18.827
+GE_CRY1_24,CRY1,85.521,178.032,39.845,0.0,,Fluorescence resonance detection,18.639
+GE_CRY1_25,CRY1,87.258,194.106,39.23,0.0,,Fluorescence resonance detection,19.905
+GE_CRY1_26,CRY1,89.196,201.758,43.019,0.0,,Fluorescence resonance detection,19.986
+GE_CRY1_27,CRY1,88.337,163.303,44.55,0.0,,Fluorescence resonance detection,17.525
+GE_CRY1_28,CRY1,90.457,187.856,40.852,0.0,,Fluorescence resonance detection,16.872
+GE_CRY1_29,CRY1,91.625,178.222,40.921,0.0,,Fluorescence resonance detection,19.159
+GE_CRY1_30,CRY1,92.746,187.439,38.372,0.0,,Fluorescence resonance detection,17.607
+GE_CRY1_31,CRY1,90.135,196.785,37.298,0.0,,Fluorescence resonance detection,17.576
+GE_CRY1_32,CRY1,88.224,198.447,40.898,0.0,,Fluorescence resonance detection,19.389
+GE_CRY1_33,CRY1,92.149,185.108,47.777,0.0,,Fluorescence resonance detection,15.977
+GE_CRY1_34,CRY1,92.172,176.142,46.94,0.0,,Fluorescence resonance detection,20.718
+GE_CRY1_35,CRY1,85.268,168.822,40.716,0.0,,Fluorescence resonance detection,16.349
+GE_CRY1_36,CRY1,89.99,184.709,40.572,0.0,,Fluorescence resonance detection,17.67
+GE_PsaB_01,PsaB,66.506,86.224,18.256,9.141,99.716,Chloroplast imaging,
+GE_PsaB_02,PsaB,71.939,93.615,18.408,8.524,115.955,Chloroplast imaging,
+GE_PsaB_03,PsaB,62.591,96.152,18.921,8.348,126.653,Chloroplast imaging,
+GE_PsaB_04,PsaB,69.45,99.093,17.676,8.548,106.785,Chloroplast imaging,
+GE_PsaB_05,PsaB,72.354,93.503,19.788,9.293,112.934,Chloroplast imaging,
+GE_PsaB_06,PsaB,69.518,91.923,20.293,8.716,132.825,Chloroplast imaging,
+GE_PsaB_07,PsaB,71.204,90.63,19.197,8.98,113.775,Chloroplast imaging,
+GE_PsaB_08,PsaB,64.594,95.498,19.781,8.839,123.792,Chloroplast imaging,
+GE_PsaB_09,PsaB,67.941,97.391,18.686,9.837,89.956,Chloroplast imaging,
+GE_PsaB_10,PsaB,69.881,92.168,18.383,8.222,123.583,Chloroplast imaging,
+GE_PsaB_11,PsaB,68.759,82.848,18.862,8.736,115.911,Chloroplast imaging,
+GE_PsaB_12,PsaB,71.305,92.794,20.504,8.405,143.95,Chloroplast imaging,
+GE_PsaB_13,PsaB,71.916,93.561,18.549,8.96,107.02,Chloroplast imaging,
+GE_PsaB_14,PsaB,69.944,80.156,19.922,8.07,146.865,Chloroplast imaging,
+GE_PsaB_15,PsaB,68.009,89.356,19.408,8.984,116.028,Chloroplast imaging,
+GE_PsaB_16,PsaB,70.211,88.687,17.166,8.631,98.888,Chloroplast imaging,
+GE_PsaB_17,PsaB,66.695,97.828,17.844,8.851,101.604,Chloroplast imaging,
+GE_PsaB_18,PsaB,67.716,93.521,18.404,9.226,99.48,Chloroplast imaging,
+GE_PsaB_19,PsaB,67.673,87.419,16.554,9.881,67.534,Chloroplast imaging,
+GE_PsaB_20,PsaB,67.161,94.389,19.351,8.567,125.878,Chloroplast imaging,
+GE_PsaB_21,PsaB,68.188,92.249,18.489,8.377,120.711,Chloroplast imaging,
+GE_PsaB_22,PsaB,69.651,99.312,17.246,9.672,78.309,Chloroplast imaging,
+GE_PsaB_23,PsaB,70.575,90.35,19.817,8.866,123.517,Chloroplast imaging,
+GE_PsaB_24,PsaB,67.32,95.318,18.653,9.945,87.562,Chloroplast imaging,
+GE_PsaB_25,PsaB,68.875,84.621,17.672,8.195,115.644,Chloroplast imaging,
+GE_PsaB_26,PsaB,67.8,87.771,19.002,8.243,130.523,Chloroplast imaging,
+GE_PsaB_27,PsaB,70.004,89.591,19.306,8.754,120.539,Chloroplast imaging,
+GE_PsaB_28,PsaB,67.722,92.862,19.172,9.858,94.482,Chloroplast imaging,
+GE_PsaB_29,PsaB,68.114,96.311,17.255,9.272,86.098,Chloroplast imaging,
+GE_PsaB_30,PsaB,65.665,99.443,16.926,8.239,105.438,Chloroplast imaging,
+GE_PsaB_31,PsaB,71.342,94.189,19.223,9.387,104.783,Chloroplast imaging,
+GE_PsaB_32,PsaB,71.556,100.66,18.615,9.023,106.306,Chloroplast imaging,
+GE_PsaB_33,PsaB,72.158,92.643,18.986,9.023,110.418,Chloroplast imaging,
+GE_PsaB_34,PsaB,67.719,97.421,18.306,8.791,108.236,Chloroplast imaging,
+GE_PsaB_35,PsaB,68.747,92.724,17.925,8.472,111.579,Chloroplast imaging,
+GE_PsaB_36,PsaB,69.597,94.98,17.053,9.526,79.015,Chloroplast imaging,

@@ -1,0 +1,361 @@
+replicate_id,metabolite,strain_type,flux_mmol_gdcw_h,energy_expenditure_atp_per_mmol,metabolic_module
+MF_RuBP_Wi_01,Ru-BP,Wild-type,11.307,2.309,Calvin cycle
+MF_RuBP_Wi_02,Ru-BP,Wild-type,11.697,2.109,Calvin cycle
+MF_RuBP_Wi_03,Ru-BP,Wild-type,12.229,2.084,Calvin cycle
+MF_RuBP_Wi_04,Ru-BP,Wild-type,10.748,2.143,Calvin cycle
+MF_RuBP_Wi_05,Ru-BP,Wild-type,12.231,1.981,Calvin cycle
+MF_RuBP_Wi_06,Ru-BP,Wild-type,11.807,2.244,Calvin cycle
+MF_RuBP_Wi_07,Ru-BP,Wild-type,12.57,2.143,Calvin cycle
+MF_RuBP_Wi_08,Ru-BP,Wild-type,12.133,2.155,Calvin cycle
+MF_RuBP_Wi_09,Ru-BP,Wild-type,12.124,1.973,Calvin cycle
+MF_RuBP_Wi_10,Ru-BP,Wild-type,13.57,2.073,Calvin cycle
+MF_RuBP_Wi_11,Ru-BP,Wild-type,12.262,1.987,Calvin cycle
+MF_RuBP_Wi_12,Ru-BP,Wild-type,11.388,2.201,Calvin cycle
+MF_RuBP_Wi_13,Ru-BP,Wild-type,11.661,2.096,Calvin cycle
+MF_RuBP_Wi_14,Ru-BP,Wild-type,11.904,2.255,Calvin cycle
+MF_RuBP_Wi_15,Ru-BP,Wild-type,11.109,2.019,Calvin cycle
+MF_RuBP_Wi_16,Ru-BP,Wild-type,11.53,1.994,Calvin cycle
+MF_RuBP_Wi_17,Ru-BP,Wild-type,11.248,2.153,Calvin cycle
+MF_RuBP_Wi_18,Ru-BP,Wild-type,12.785,1.939,Calvin cycle
+MF_RuBP_Wi_19,Ru-BP,Wild-type,11.847,2.196,Calvin cycle
+MF_RuBP_Wi_20,Ru-BP,Wild-type,12.081,1.942,Calvin cycle
+MF_RuBP_Wi_21,Ru-BP,Wild-type,12.035,2.096,Calvin cycle
+MF_RuBP_Wi_22,Ru-BP,Wild-type,12.112,2.206,Calvin cycle
+MF_RuBP_Wi_23,Ru-BP,Wild-type,11.01,2.146,Calvin cycle
+MF_RuBP_Wi_24,Ru-BP,Wild-type,11.088,2.034,Calvin cycle
+MF_RuBP_Wi_25,Ru-BP,Wild-type,12.061,2.089,Calvin cycle
+MF_RuBP_Wi_26,Ru-BP,Wild-type,11.477,2.228,Calvin cycle
+MF_RuBP_Wi_27,Ru-BP,Wild-type,11.372,2.188,Calvin cycle
+MF_RuBP_Wi_28,Ru-BP,Wild-type,10.386,2.143,Calvin cycle
+MF_RuBP_Wi_29,Ru-BP,Wild-type,12.378,1.914,Calvin cycle
+MF_RuBP_Wi_30,Ru-BP,Wild-type,13.228,1.962,Calvin cycle
+MF_RuBP_Wi_31,Ru-BP,Wild-type,11.065,2.098,Calvin cycle
+MF_RuBP_Wi_32,Ru-BP,Wild-type,12.788,2.202,Calvin cycle
+MF_RuBP_Wi_33,Ru-BP,Wild-type,11.328,2.176,Calvin cycle
+MF_RuBP_Wi_34,Ru-BP,Wild-type,10.731,1.944,Calvin cycle
+MF_RuBP_Wi_35,Ru-BP,Wild-type,11.747,2.128,Calvin cycle
+MF_RuBP_Wi_36,Ru-BP,Wild-type,11.764,2.052,Calvin cycle
+MF_RuBP_Qu_01,Ru-BP,Quantum,18.73,2.034,Calvin cycle
+MF_RuBP_Qu_02,Ru-BP,Quantum,18.518,2.131,Calvin cycle
+MF_RuBP_Qu_03,Ru-BP,Quantum,16.755,2.245,Calvin cycle
+MF_RuBP_Qu_04,Ru-BP,Quantum,15.881,1.924,Calvin cycle
+MF_RuBP_Qu_05,Ru-BP,Quantum,16.763,2.042,Calvin cycle
+MF_RuBP_Qu_06,Ru-BP,Quantum,16.711,2.072,Calvin cycle
+MF_RuBP_Qu_07,Ru-BP,Quantum,14.731,2.049,Calvin cycle
+MF_RuBP_Qu_08,Ru-BP,Quantum,16.739,2.155,Calvin cycle
+MF_RuBP_Qu_09,Ru-BP,Quantum,17.91,2.091,Calvin cycle
+MF_RuBP_Qu_10,Ru-BP,Quantum,16.009,1.992,Calvin cycle
+MF_RuBP_Qu_11,Ru-BP,Quantum,15.063,2.089,Calvin cycle
+MF_RuBP_Qu_12,Ru-BP,Quantum,17.621,2.129,Calvin cycle
+MF_RuBP_Qu_13,Ru-BP,Quantum,15.411,2.191,Calvin cycle
+MF_RuBP_Qu_14,Ru-BP,Quantum,18.439,2.084,Calvin cycle
+MF_RuBP_Qu_15,Ru-BP,Quantum,17.687,2.02,Calvin cycle
+MF_RuBP_Qu_16,Ru-BP,Quantum,17.645,2.222,Calvin cycle
+MF_RuBP_Qu_17,Ru-BP,Quantum,15.734,2.002,Calvin cycle
+MF_RuBP_Qu_18,Ru-BP,Quantum,17.363,2.138,Calvin cycle
+MF_RuBP_Qu_19,Ru-BP,Quantum,20.369,2.3,Calvin cycle
+MF_RuBP_Qu_20,Ru-BP,Quantum,17.397,2.184,Calvin cycle
+MF_RuBP_Qu_21,Ru-BP,Quantum,18.217,1.93,Calvin cycle
+MF_RuBP_Qu_22,Ru-BP,Quantum,17.747,2.036,Calvin cycle
+MF_RuBP_Qu_23,Ru-BP,Quantum,16.2,2.049,Calvin cycle
+MF_RuBP_Qu_24,Ru-BP,Quantum,18.179,2.198,Calvin cycle
+MF_RuBP_Qu_25,Ru-BP,Quantum,16.163,2.354,Calvin cycle
+MF_RuBP_Qu_26,Ru-BP,Quantum,16.231,1.966,Calvin cycle
+MF_RuBP_Qu_27,Ru-BP,Quantum,19.024,2.02,Calvin cycle
+MF_RuBP_Qu_28,Ru-BP,Quantum,16.672,2.114,Calvin cycle
+MF_RuBP_Qu_29,Ru-BP,Quantum,17.709,2.134,Calvin cycle
+MF_RuBP_Qu_30,Ru-BP,Quantum,16.83,2.101,Calvin cycle
+MF_RuBP_Qu_31,Ru-BP,Quantum,16.273,2.167,Calvin cycle
+MF_RuBP_Qu_32,Ru-BP,Quantum,18.8,2.066,Calvin cycle
+MF_RuBP_Qu_33,Ru-BP,Quantum,20.925,2.136,Calvin cycle
+MF_RuBP_Qu_34,Ru-BP,Quantum,15.948,2.007,Calvin cycle
+MF_RuBP_Qu_35,Ru-BP,Quantum,16.204,2.131,Calvin cycle
+MF_RuBP_Qu_36,Ru-BP,Quantum,16.602,2.099,Calvin cycle
+MF_3PGA_Wi_01,3-PGA,Wild-type,46.426,1.819,Carbon Fixation Core
+MF_3PGA_Wi_02,3-PGA,Wild-type,40.324,1.695,Carbon Fixation Core
+MF_3PGA_Wi_03,3-PGA,Wild-type,45.098,1.633,Carbon Fixation Core
+MF_3PGA_Wi_04,3-PGA,Wild-type,43.171,1.691,Carbon Fixation Core
+MF_3PGA_Wi_05,3-PGA,Wild-type,43.951,1.708,Carbon Fixation Core
+MF_3PGA_Wi_06,3-PGA,Wild-type,41.215,1.807,Carbon Fixation Core
+MF_3PGA_Wi_07,3-PGA,Wild-type,39.674,1.811,Carbon Fixation Core
+MF_3PGA_Wi_08,3-PGA,Wild-type,44.707,1.737,Carbon Fixation Core
+MF_3PGA_Wi_09,3-PGA,Wild-type,39.045,1.642,Carbon Fixation Core
+MF_3PGA_Wi_10,3-PGA,Wild-type,45.201,1.806,Carbon Fixation Core
+MF_3PGA_Wi_11,3-PGA,Wild-type,39.483,1.716,Carbon Fixation Core
+MF_3PGA_Wi_12,3-PGA,Wild-type,37.988,1.709,Carbon Fixation Core
+MF_3PGA_Wi_13,3-PGA,Wild-type,41.012,1.733,Carbon Fixation Core
+MF_3PGA_Wi_14,3-PGA,Wild-type,41.57,1.8,Carbon Fixation Core
+MF_3PGA_Wi_15,3-PGA,Wild-type,44.0,1.627,Carbon Fixation Core
+MF_3PGA_Wi_16,3-PGA,Wild-type,39.548,1.598,Carbon Fixation Core
+MF_3PGA_Wi_17,3-PGA,Wild-type,42.935,1.619,Carbon Fixation Core
+MF_3PGA_Wi_18,3-PGA,Wild-type,45.285,1.706,Carbon Fixation Core
+MF_3PGA_Wi_19,3-PGA,Wild-type,43.192,1.606,Carbon Fixation Core
+MF_3PGA_Wi_20,3-PGA,Wild-type,39.942,1.704,Carbon Fixation Core
+MF_3PGA_Wi_21,3-PGA,Wild-type,44.907,1.724,Carbon Fixation Core
+MF_3PGA_Wi_22,3-PGA,Wild-type,41.828,1.743,Carbon Fixation Core
+MF_3PGA_Wi_23,3-PGA,Wild-type,44.943,1.771,Carbon Fixation Core
+MF_3PGA_Wi_24,3-PGA,Wild-type,43.871,1.585,Carbon Fixation Core
+MF_3PGA_Wi_25,3-PGA,Wild-type,41.47,1.693,Carbon Fixation Core
+MF_3PGA_Wi_26,3-PGA,Wild-type,37.265,1.733,Carbon Fixation Core
+MF_3PGA_Wi_27,3-PGA,Wild-type,41.573,1.678,Carbon Fixation Core
+MF_3PGA_Wi_28,3-PGA,Wild-type,39.952,1.66,Carbon Fixation Core
+MF_3PGA_Wi_29,3-PGA,Wild-type,48.24,1.757,Carbon Fixation Core
+MF_3PGA_Wi_30,3-PGA,Wild-type,39.729,1.716,Carbon Fixation Core
+MF_3PGA_Wi_31,3-PGA,Wild-type,43.613,1.65,Carbon Fixation Core
+MF_3PGA_Wi_32,3-PGA,Wild-type,39.93,1.637,Carbon Fixation Core
+MF_3PGA_Wi_33,3-PGA,Wild-type,49.175,1.684,Carbon Fixation Core
+MF_3PGA_Wi_34,3-PGA,Wild-type,39.781,1.691,Carbon Fixation Core
+MF_3PGA_Wi_35,3-PGA,Wild-type,40.255,1.732,Carbon Fixation Core
+MF_3PGA_Wi_36,3-PGA,Wild-type,42.499,1.577,Carbon Fixation Core
+MF_3PGA_Qu_01,3-PGA,Quantum,65.975,1.646,Carbon Fixation Core
+MF_3PGA_Qu_02,3-PGA,Quantum,65.078,1.697,Carbon Fixation Core
+MF_3PGA_Qu_03,3-PGA,Quantum,67.139,1.779,Carbon Fixation Core
+MF_3PGA_Qu_04,3-PGA,Quantum,66.197,1.67,Carbon Fixation Core
+MF_3PGA_Qu_05,3-PGA,Quantum,63.502,1.624,Carbon Fixation Core
+MF_3PGA_Qu_06,3-PGA,Quantum,66.398,1.68,Carbon Fixation Core
+MF_3PGA_Qu_07,3-PGA,Quantum,61.975,1.777,Carbon Fixation Core
+MF_3PGA_Qu_08,3-PGA,Quantum,66.187,1.677,Carbon Fixation Core
+MF_3PGA_Qu_09,3-PGA,Quantum,61.868,1.681,Carbon Fixation Core
+MF_3PGA_Qu_10,3-PGA,Quantum,62.212,1.603,Carbon Fixation Core
+MF_3PGA_Qu_11,3-PGA,Quantum,56.231,1.795,Carbon Fixation Core
+MF_3PGA_Qu_12,3-PGA,Quantum,64.949,1.595,Carbon Fixation Core
+MF_3PGA_Qu_13,3-PGA,Quantum,60.45,1.743,Carbon Fixation Core
+MF_3PGA_Qu_14,3-PGA,Quantum,69.897,1.611,Carbon Fixation Core
+MF_3PGA_Qu_15,3-PGA,Quantum,69.627,1.743,Carbon Fixation Core
+MF_3PGA_Qu_16,3-PGA,Quantum,63.629,1.766,Carbon Fixation Core
+MF_3PGA_Qu_17,3-PGA,Quantum,71.332,1.677,Carbon Fixation Core
+MF_3PGA_Qu_18,3-PGA,Quantum,63.189,1.796,Carbon Fixation Core
+MF_3PGA_Qu_19,3-PGA,Quantum,64.321,1.697,Carbon Fixation Core
+MF_3PGA_Qu_20,3-PGA,Quantum,58.267,1.747,Carbon Fixation Core
+MF_3PGA_Qu_21,3-PGA,Quantum,61.763,1.772,Carbon Fixation Core
+MF_3PGA_Qu_22,3-PGA,Quantum,68.821,1.67,Carbon Fixation Core
+MF_3PGA_Qu_23,3-PGA,Quantum,64.484,1.757,Carbon Fixation Core
+MF_3PGA_Qu_24,3-PGA,Quantum,58.488,1.815,Carbon Fixation Core
+MF_3PGA_Qu_25,3-PGA,Quantum,62.235,1.626,Carbon Fixation Core
+MF_3PGA_Qu_26,3-PGA,Quantum,60.82,1.634,Carbon Fixation Core
+MF_3PGA_Qu_27,3-PGA,Quantum,61.854,1.696,Carbon Fixation Core
+MF_3PGA_Qu_28,3-PGA,Quantum,65.549,1.723,Carbon Fixation Core
+MF_3PGA_Qu_29,3-PGA,Quantum,60.981,1.768,Carbon Fixation Core
+MF_3PGA_Qu_30,3-PGA,Quantum,63.619,1.64,Carbon Fixation Core
+MF_3PGA_Qu_31,3-PGA,Quantum,63.377,1.736,Carbon Fixation Core
+MF_3PGA_Qu_32,3-PGA,Quantum,63.713,1.732,Carbon Fixation Core
+MF_3PGA_Qu_33,3-PGA,Quantum,60.585,1.708,Carbon Fixation Core
+MF_3PGA_Qu_34,3-PGA,Quantum,60.666,1.577,Carbon Fixation Core
+MF_3PGA_Qu_35,3-PGA,Quantum,62.541,1.726,Carbon Fixation Core
+MF_3PGA_Qu_36,3-PGA,Quantum,65.279,1.617,Carbon Fixation Core
+MF_Glycerate_Wi_01,Glycerate,Wild-type,7.361,0.794,Photorespiratory bypass
+MF_Glycerate_Wi_02,Glycerate,Wild-type,7.571,0.795,Photorespiratory bypass
+MF_Glycerate_Wi_03,Glycerate,Wild-type,7.079,0.794,Photorespiratory bypass
+MF_Glycerate_Wi_04,Glycerate,Wild-type,7.856,0.785,Photorespiratory bypass
+MF_Glycerate_Wi_05,Glycerate,Wild-type,7.407,0.827,Photorespiratory bypass
+MF_Glycerate_Wi_06,Glycerate,Wild-type,7.577,0.712,Photorespiratory bypass
+MF_Glycerate_Wi_07,Glycerate,Wild-type,7.79,0.847,Photorespiratory bypass
+MF_Glycerate_Wi_08,Glycerate,Wild-type,8.155,0.802,Photorespiratory bypass
+MF_Glycerate_Wi_09,Glycerate,Wild-type,7.435,0.823,Photorespiratory bypass
+MF_Glycerate_Wi_10,Glycerate,Wild-type,7.869,0.764,Photorespiratory bypass
+MF_Glycerate_Wi_11,Glycerate,Wild-type,7.508,0.783,Photorespiratory bypass
+MF_Glycerate_Wi_12,Glycerate,Wild-type,7.444,0.871,Photorespiratory bypass
+MF_Glycerate_Wi_13,Glycerate,Wild-type,7.334,0.779,Photorespiratory bypass
+MF_Glycerate_Wi_14,Glycerate,Wild-type,7.929,0.809,Photorespiratory bypass
+MF_Glycerate_Wi_15,Glycerate,Wild-type,7.589,0.814,Photorespiratory bypass
+MF_Glycerate_Wi_16,Glycerate,Wild-type,7.426,0.798,Photorespiratory bypass
+MF_Glycerate_Wi_17,Glycerate,Wild-type,7.564,0.819,Photorespiratory bypass
+MF_Glycerate_Wi_18,Glycerate,Wild-type,7.114,0.832,Photorespiratory bypass
+MF_Glycerate_Wi_19,Glycerate,Wild-type,7.08,0.83,Photorespiratory bypass
+MF_Glycerate_Wi_20,Glycerate,Wild-type,7.279,0.818,Photorespiratory bypass
+MF_Glycerate_Wi_21,Glycerate,Wild-type,7.729,0.858,Photorespiratory bypass
+MF_Glycerate_Wi_22,Glycerate,Wild-type,6.733,0.823,Photorespiratory bypass
+MF_Glycerate_Wi_23,Glycerate,Wild-type,7.708,0.775,Photorespiratory bypass
+MF_Glycerate_Wi_24,Glycerate,Wild-type,6.711,0.8,Photorespiratory bypass
+MF_Glycerate_Wi_25,Glycerate,Wild-type,7.072,0.823,Photorespiratory bypass
+MF_Glycerate_Wi_26,Glycerate,Wild-type,7.357,0.824,Photorespiratory bypass
+MF_Glycerate_Wi_27,Glycerate,Wild-type,7.941,0.773,Photorespiratory bypass
+MF_Glycerate_Wi_28,Glycerate,Wild-type,7.609,0.778,Photorespiratory bypass
+MF_Glycerate_Wi_29,Glycerate,Wild-type,6.131,0.758,Photorespiratory bypass
+MF_Glycerate_Wi_30,Glycerate,Wild-type,7.9,0.77,Photorespiratory bypass
+MF_Glycerate_Wi_31,Glycerate,Wild-type,7.234,0.804,Photorespiratory bypass
+MF_Glycerate_Wi_32,Glycerate,Wild-type,8.133,0.796,Photorespiratory bypass
+MF_Glycerate_Wi_33,Glycerate,Wild-type,7.84,0.739,Photorespiratory bypass
+MF_Glycerate_Wi_34,Glycerate,Wild-type,7.708,0.808,Photorespiratory bypass
+MF_Glycerate_Wi_35,Glycerate,Wild-type,7.57,0.782,Photorespiratory bypass
+MF_Glycerate_Wi_36,Glycerate,Wild-type,8.256,0.795,Photorespiratory bypass
+MF_Glycerate_Qu_01,Glycerate,Quantum,3.743,0.822,Photorespiratory bypass
+MF_Glycerate_Qu_02,Glycerate,Quantum,3.782,0.819,Photorespiratory bypass
+MF_Glycerate_Qu_03,Glycerate,Quantum,4.123,0.791,Photorespiratory bypass
+MF_Glycerate_Qu_04,Glycerate,Quantum,4.107,0.821,Photorespiratory bypass
+MF_Glycerate_Qu_05,Glycerate,Quantum,4.596,0.851,Photorespiratory bypass
+MF_Glycerate_Qu_06,Glycerate,Quantum,3.889,0.799,Photorespiratory bypass
+MF_Glycerate_Qu_07,Glycerate,Quantum,3.788,0.819,Photorespiratory bypass
+MF_Glycerate_Qu_08,Glycerate,Quantum,4.254,0.838,Photorespiratory bypass
+MF_Glycerate_Qu_09,Glycerate,Quantum,4.067,0.821,Photorespiratory bypass
+MF_Glycerate_Qu_10,Glycerate,Quantum,4.456,0.791,Photorespiratory bypass
+MF_Glycerate_Qu_11,Glycerate,Quantum,4.241,0.769,Photorespiratory bypass
+MF_Glycerate_Qu_12,Glycerate,Quantum,4.049,0.797,Photorespiratory bypass
+MF_Glycerate_Qu_13,Glycerate,Quantum,4.181,0.788,Photorespiratory bypass
+MF_Glycerate_Qu_14,Glycerate,Quantum,4.083,0.774,Photorespiratory bypass
+MF_Glycerate_Qu_15,Glycerate,Quantum,4.494,0.787,Photorespiratory bypass
+MF_Glycerate_Qu_16,Glycerate,Quantum,4.308,0.811,Photorespiratory bypass
+MF_Glycerate_Qu_17,Glycerate,Quantum,4.243,0.795,Photorespiratory bypass
+MF_Glycerate_Qu_18,Glycerate,Quantum,4.222,0.749,Photorespiratory bypass
+MF_Glycerate_Qu_19,Glycerate,Quantum,4.085,0.733,Photorespiratory bypass
+MF_Glycerate_Qu_20,Glycerate,Quantum,4.861,0.851,Photorespiratory bypass
+MF_Glycerate_Qu_21,Glycerate,Quantum,3.704,0.822,Photorespiratory bypass
+MF_Glycerate_Qu_22,Glycerate,Quantum,4.191,0.781,Photorespiratory bypass
+MF_Glycerate_Qu_23,Glycerate,Quantum,4.098,0.729,Photorespiratory bypass
+MF_Glycerate_Qu_24,Glycerate,Quantum,4.484,0.826,Photorespiratory bypass
+MF_Glycerate_Qu_25,Glycerate,Quantum,4.538,0.823,Photorespiratory bypass
+MF_Glycerate_Qu_26,Glycerate,Quantum,4.139,0.783,Photorespiratory bypass
+MF_Glycerate_Qu_27,Glycerate,Quantum,3.987,0.807,Photorespiratory bypass
+MF_Glycerate_Qu_28,Glycerate,Quantum,4.54,0.777,Photorespiratory bypass
+MF_Glycerate_Qu_29,Glycerate,Quantum,4.239,0.856,Photorespiratory bypass
+MF_Glycerate_Qu_30,Glycerate,Quantum,4.547,0.809,Photorespiratory bypass
+MF_Glycerate_Qu_31,Glycerate,Quantum,4.459,0.823,Photorespiratory bypass
+MF_Glycerate_Qu_32,Glycerate,Quantum,4.291,0.831,Photorespiratory bypass
+MF_Glycerate_Qu_33,Glycerate,Quantum,4.138,0.798,Photorespiratory bypass
+MF_Glycerate_Qu_34,Glycerate,Quantum,3.984,0.741,Photorespiratory bypass
+MF_Glycerate_Qu_35,Glycerate,Quantum,4.11,0.788,Photorespiratory bypass
+MF_Glycerate_Qu_36,Glycerate,Quantum,4.177,0.78,Photorespiratory bypass
+MF_Ribulose5P_Wi_01,Ribulose-5P,Wild-type,18.865,1.339,pentose phosphate pathway
+MF_Ribulose5P_Wi_02,Ribulose-5P,Wild-type,20.123,1.353,pentose phosphate pathway
+MF_Ribulose5P_Wi_03,Ribulose-5P,Wild-type,22.731,1.341,pentose phosphate pathway
+MF_Ribulose5P_Wi_04,Ribulose-5P,Wild-type,22.229,1.439,pentose phosphate pathway
+MF_Ribulose5P_Wi_05,Ribulose-5P,Wild-type,21.014,1.436,pentose phosphate pathway
+MF_Ribulose5P_Wi_06,Ribulose-5P,Wild-type,21.959,1.348,pentose phosphate pathway
+MF_Ribulose5P_Wi_07,Ribulose-5P,Wild-type,21.996,1.422,pentose phosphate pathway
+MF_Ribulose5P_Wi_08,Ribulose-5P,Wild-type,21.465,1.315,pentose phosphate pathway
+MF_Ribulose5P_Wi_09,Ribulose-5P,Wild-type,21.262,1.274,pentose phosphate pathway
+MF_Ribulose5P_Wi_10,Ribulose-5P,Wild-type,21.517,1.406,pentose phosphate pathway
+MF_Ribulose5P_Wi_11,Ribulose-5P,Wild-type,23.951,1.386,pentose phosphate pathway
+MF_Ribulose5P_Wi_12,Ribulose-5P,Wild-type,23.456,1.413,pentose phosphate pathway
+MF_Ribulose5P_Wi_13,Ribulose-5P,Wild-type,22.625,1.398,pentose phosphate pathway
+MF_Ribulose5P_Wi_14,Ribulose-5P,Wild-type,19.792,1.376,pentose phosphate pathway
+MF_Ribulose5P_Wi_15,Ribulose-5P,Wild-type,21.776,1.322,pentose phosphate pathway
+MF_Ribulose5P_Wi_16,Ribulose-5P,Wild-type,21.84,1.404,pentose phosphate pathway
+MF_Ribulose5P_Wi_17,Ribulose-5P,Wild-type,22.248,1.36,pentose phosphate pathway
+MF_Ribulose5P_Wi_18,Ribulose-5P,Wild-type,22.764,1.453,pentose phosphate pathway
+MF_Ribulose5P_Wi_19,Ribulose-5P,Wild-type,18.87,1.439,pentose phosphate pathway
+MF_Ribulose5P_Wi_20,Ribulose-5P,Wild-type,22.228,1.459,pentose phosphate pathway
+MF_Ribulose5P_Wi_21,Ribulose-5P,Wild-type,22.993,1.366,pentose phosphate pathway
+MF_Ribulose5P_Wi_22,Ribulose-5P,Wild-type,23.526,1.427,pentose phosphate pathway
+MF_Ribulose5P_Wi_23,Ribulose-5P,Wild-type,21.88,1.406,pentose phosphate pathway
+MF_Ribulose5P_Wi_24,Ribulose-5P,Wild-type,22.465,1.431,pentose phosphate pathway
+MF_Ribulose5P_Wi_25,Ribulose-5P,Wild-type,21.491,1.497,pentose phosphate pathway
+MF_Ribulose5P_Wi_26,Ribulose-5P,Wild-type,21.942,1.458,pentose phosphate pathway
+MF_Ribulose5P_Wi_27,Ribulose-5P,Wild-type,23.577,1.499,pentose phosphate pathway
+MF_Ribulose5P_Wi_28,Ribulose-5P,Wild-type,22.753,1.387,pentose phosphate pathway
+MF_Ribulose5P_Wi_29,Ribulose-5P,Wild-type,22.548,1.296,pentose phosphate pathway
+MF_Ribulose5P_Wi_30,Ribulose-5P,Wild-type,22.958,1.391,pentose phosphate pathway
+MF_Ribulose5P_Wi_31,Ribulose-5P,Wild-type,22.219,1.477,pentose phosphate pathway
+MF_Ribulose5P_Wi_32,Ribulose-5P,Wild-type,23.825,1.389,pentose phosphate pathway
+MF_Ribulose5P_Wi_33,Ribulose-5P,Wild-type,20.985,1.474,pentose phosphate pathway
+MF_Ribulose5P_Wi_34,Ribulose-5P,Wild-type,21.714,1.434,pentose phosphate pathway
+MF_Ribulose5P_Wi_35,Ribulose-5P,Wild-type,19.69,1.42,pentose phosphate pathway
+MF_Ribulose5P_Wi_36,Ribulose-5P,Wild-type,21.123,1.365,pentose phosphate pathway
+MF_Ribulose5P_Qu_01,Ribulose-5P,Quantum,28.032,1.426,pentose phosphate pathway
+MF_Ribulose5P_Qu_02,Ribulose-5P,Quantum,30.52,1.435,pentose phosphate pathway
+MF_Ribulose5P_Qu_03,Ribulose-5P,Quantum,30.335,1.445,pentose phosphate pathway
+MF_Ribulose5P_Qu_04,Ribulose-5P,Quantum,28.724,1.359,pentose phosphate pathway
+MF_Ribulose5P_Qu_05,Ribulose-5P,Quantum,28.845,1.342,pentose phosphate pathway
+MF_Ribulose5P_Qu_06,Ribulose-5P,Quantum,33.532,1.387,pentose phosphate pathway
+MF_Ribulose5P_Qu_07,Ribulose-5P,Quantum,30.39,1.313,pentose phosphate pathway
+MF_Ribulose5P_Qu_08,Ribulose-5P,Quantum,29.495,1.304,pentose phosphate pathway
+MF_Ribulose5P_Qu_09,Ribulose-5P,Quantum,31.957,1.431,pentose phosphate pathway
+MF_Ribulose5P_Qu_10,Ribulose-5P,Quantum,29.372,1.369,pentose phosphate pathway
+MF_Ribulose5P_Qu_11,Ribulose-5P,Quantum,26.997,1.443,pentose phosphate pathway
+MF_Ribulose5P_Qu_12,Ribulose-5P,Quantum,28.403,1.379,pentose phosphate pathway
+MF_Ribulose5P_Qu_13,Ribulose-5P,Quantum,28.572,1.363,pentose phosphate pathway
+MF_Ribulose5P_Qu_14,Ribulose-5P,Quantum,31.133,1.291,pentose phosphate pathway
+MF_Ribulose5P_Qu_15,Ribulose-5P,Quantum,30.34,1.461,pentose phosphate pathway
+MF_Ribulose5P_Qu_16,Ribulose-5P,Quantum,29.179,1.377,pentose phosphate pathway
+MF_Ribulose5P_Qu_17,Ribulose-5P,Quantum,33.325,1.467,pentose phosphate pathway
+MF_Ribulose5P_Qu_18,Ribulose-5P,Quantum,28.004,1.435,pentose phosphate pathway
+MF_Ribulose5P_Qu_19,Ribulose-5P,Quantum,27.017,1.384,pentose phosphate pathway
+MF_Ribulose5P_Qu_20,Ribulose-5P,Quantum,27.102,1.458,pentose phosphate pathway
+MF_Ribulose5P_Qu_21,Ribulose-5P,Quantum,29.49,1.45,pentose phosphate pathway
+MF_Ribulose5P_Qu_22,Ribulose-5P,Quantum,27.568,1.456,pentose phosphate pathway
+MF_Ribulose5P_Qu_23,Ribulose-5P,Quantum,30.449,1.432,pentose phosphate pathway
+MF_Ribulose5P_Qu_24,Ribulose-5P,Quantum,30.583,1.379,pentose phosphate pathway
+MF_Ribulose5P_Qu_25,Ribulose-5P,Quantum,30.529,1.434,pentose phosphate pathway
+MF_Ribulose5P_Qu_26,Ribulose-5P,Quantum,26.795,1.397,pentose phosphate pathway
+MF_Ribulose5P_Qu_27,Ribulose-5P,Quantum,28.504,1.346,pentose phosphate pathway
+MF_Ribulose5P_Qu_28,Ribulose-5P,Quantum,29.249,1.461,pentose phosphate pathway
+MF_Ribulose5P_Qu_29,Ribulose-5P,Quantum,29.978,1.39,pentose phosphate pathway
+MF_Ribulose5P_Qu_30,Ribulose-5P,Quantum,27.234,1.395,pentose phosphate pathway
+MF_Ribulose5P_Qu_31,Ribulose-5P,Quantum,31.119,1.414,pentose phosphate pathway
+MF_Ribulose5P_Qu_32,Ribulose-5P,Quantum,29.472,1.423,pentose phosphate pathway
+MF_Ribulose5P_Qu_33,Ribulose-5P,Quantum,31.316,1.441,pentose phosphate pathway
+MF_Ribulose5P_Qu_34,Ribulose-5P,Quantum,30.069,1.323,pentose phosphate pathway
+MF_Ribulose5P_Qu_35,Ribulose-5P,Quantum,27.632,1.379,pentose phosphate pathway
+MF_Ribulose5P_Qu_36,Ribulose-5P,Quantum,27.137,1.412,pentose phosphate pathway
+MF_Pyruvate_Wi_01,Pyruvate,Wild-type,13.928,2.233,Pyruvate metabolism
+MF_Pyruvate_Wi_02,Pyruvate,Wild-type,16.056,2.25,Pyruvate metabolism
+MF_Pyruvate_Wi_03,Pyruvate,Wild-type,15.083,2.375,Pyruvate metabolism
+MF_Pyruvate_Wi_04,Pyruvate,Wild-type,15.073,2.435,Pyruvate metabolism
+MF_Pyruvate_Wi_05,Pyruvate,Wild-type,15.959,2.224,Pyruvate metabolism
+MF_Pyruvate_Wi_06,Pyruvate,Wild-type,16.908,2.324,Pyruvate metabolism
+MF_Pyruvate_Wi_07,Pyruvate,Wild-type,14.24,2.329,Pyruvate metabolism
+MF_Pyruvate_Wi_08,Pyruvate,Wild-type,16.041,2.559,Pyruvate metabolism
+MF_Pyruvate_Wi_09,Pyruvate,Wild-type,15.482,2.567,Pyruvate metabolism
+MF_Pyruvate_Wi_10,Pyruvate,Wild-type,15.284,2.28,Pyruvate metabolism
+MF_Pyruvate_Wi_11,Pyruvate,Wild-type,14.98,2.308,Pyruvate metabolism
+MF_Pyruvate_Wi_12,Pyruvate,Wild-type,15.863,2.237,Pyruvate metabolism
+MF_Pyruvate_Wi_13,Pyruvate,Wild-type,15.875,2.394,Pyruvate metabolism
+MF_Pyruvate_Wi_14,Pyruvate,Wild-type,14.77,2.27,Pyruvate metabolism
+MF_Pyruvate_Wi_15,Pyruvate,Wild-type,15.988,2.325,Pyruvate metabolism
+MF_Pyruvate_Wi_16,Pyruvate,Wild-type,14.036,2.377,Pyruvate metabolism
+MF_Pyruvate_Wi_17,Pyruvate,Wild-type,15.96,2.217,Pyruvate metabolism
+MF_Pyruvate_Wi_18,Pyruvate,Wild-type,15.958,2.202,Pyruvate metabolism
+MF_Pyruvate_Wi_19,Pyruvate,Wild-type,16.835,2.295,Pyruvate metabolism
+MF_Pyruvate_Wi_20,Pyruvate,Wild-type,14.971,2.33,Pyruvate metabolism
+MF_Pyruvate_Wi_21,Pyruvate,Wild-type,15.139,2.332,Pyruvate metabolism
+MF_Pyruvate_Wi_22,Pyruvate,Wild-type,14.88,2.293,Pyruvate metabolism
+MF_Pyruvate_Wi_23,Pyruvate,Wild-type,16.358,2.275,Pyruvate metabolism
+MF_Pyruvate_Wi_24,Pyruvate,Wild-type,16.426,2.371,Pyruvate metabolism
+MF_Pyruvate_Wi_25,Pyruvate,Wild-type,15.517,2.094,Pyruvate metabolism
+MF_Pyruvate_Wi_26,Pyruvate,Wild-type,14.733,2.285,Pyruvate metabolism
+MF_Pyruvate_Wi_27,Pyruvate,Wild-type,16.223,2.431,Pyruvate metabolism
+MF_Pyruvate_Wi_28,Pyruvate,Wild-type,15.701,2.272,Pyruvate metabolism
+MF_Pyruvate_Wi_29,Pyruvate,Wild-type,15.621,2.137,Pyruvate metabolism
+MF_Pyruvate_Wi_30,Pyruvate,Wild-type,15.64,2.327,Pyruvate metabolism
+MF_Pyruvate_Wi_31,Pyruvate,Wild-type,15.307,2.204,Pyruvate metabolism
+MF_Pyruvate_Wi_32,Pyruvate,Wild-type,15.882,2.156,Pyruvate metabolism
+MF_Pyruvate_Wi_33,Pyruvate,Wild-type,17.094,2.195,Pyruvate metabolism
+MF_Pyruvate_Wi_34,Pyruvate,Wild-type,16.487,2.343,Pyruvate metabolism
+MF_Pyruvate_Wi_35,Pyruvate,Wild-type,15.039,2.3,Pyruvate metabolism
+MF_Pyruvate_Wi_36,Pyruvate,Wild-type,16.263,2.257,Pyruvate metabolism
+MF_Pyruvate_Qu_01,Pyruvate,Quantum,23.373,2.368,Pyruvate metabolism
+MF_Pyruvate_Qu_02,Pyruvate,Quantum,21.466,2.202,Pyruvate metabolism
+MF_Pyruvate_Qu_03,Pyruvate,Quantum,24.098,2.348,Pyruvate metabolism
+MF_Pyruvate_Qu_04,Pyruvate,Quantum,21.784,2.247,Pyruvate metabolism
+MF_Pyruvate_Qu_05,Pyruvate,Quantum,20.965,2.34,Pyruvate metabolism
+MF_Pyruvate_Qu_06,Pyruvate,Quantum,22.465,2.061,Pyruvate metabolism
+MF_Pyruvate_Qu_07,Pyruvate,Quantum,23.972,2.452,Pyruvate metabolism
+MF_Pyruvate_Qu_08,Pyruvate,Quantum,24.002,2.36,Pyruvate metabolism
+MF_Pyruvate_Qu_09,Pyruvate,Quantum,22.492,2.173,Pyruvate metabolism
+MF_Pyruvate_Qu_10,Pyruvate,Quantum,24.666,2.356,Pyruvate metabolism
+MF_Pyruvate_Qu_11,Pyruvate,Quantum,22.169,2.459,Pyruvate metabolism
+MF_Pyruvate_Qu_12,Pyruvate,Quantum,20.85,2.265,Pyruvate metabolism
+MF_Pyruvate_Qu_13,Pyruvate,Quantum,23.252,2.435,Pyruvate metabolism
+MF_Pyruvate_Qu_14,Pyruvate,Quantum,22.047,2.366,Pyruvate metabolism
+MF_Pyruvate_Qu_15,Pyruvate,Quantum,25.854,2.294,Pyruvate metabolism
+MF_Pyruvate_Qu_16,Pyruvate,Quantum,20.377,2.348,Pyruvate metabolism
+MF_Pyruvate_Qu_17,Pyruvate,Quantum,24.416,2.247,Pyruvate metabolism
+MF_Pyruvate_Qu_18,Pyruvate,Quantum,22.3,2.244,Pyruvate metabolism
+MF_Pyruvate_Qu_19,Pyruvate,Quantum,23.225,2.384,Pyruvate metabolism
+MF_Pyruvate_Qu_20,Pyruvate,Quantum,22.615,2.466,Pyruvate metabolism
+MF_Pyruvate_Qu_21,Pyruvate,Quantum,22.474,2.292,Pyruvate metabolism
+MF_Pyruvate_Qu_22,Pyruvate,Quantum,22.151,2.242,Pyruvate metabolism
+MF_Pyruvate_Qu_23,Pyruvate,Quantum,22.987,2.249,Pyruvate metabolism
+MF_Pyruvate_Qu_24,Pyruvate,Quantum,23.487,2.11,Pyruvate metabolism
+MF_Pyruvate_Qu_25,Pyruvate,Quantum,22.949,2.326,Pyruvate metabolism
+MF_Pyruvate_Qu_26,Pyruvate,Quantum,22.184,2.267,Pyruvate metabolism
+MF_Pyruvate_Qu_27,Pyruvate,Quantum,20.455,2.35,Pyruvate metabolism
+MF_Pyruvate_Qu_28,Pyruvate,Quantum,23.956,2.15,Pyruvate metabolism
+MF_Pyruvate_Qu_29,Pyruvate,Quantum,23.8,2.404,Pyruvate metabolism
+MF_Pyruvate_Qu_30,Pyruvate,Quantum,22.748,2.492,Pyruvate metabolism
+MF_Pyruvate_Qu_31,Pyruvate,Quantum,24.903,2.363,Pyruvate metabolism
+MF_Pyruvate_Qu_32,Pyruvate,Quantum,23.533,2.198,Pyruvate metabolism
+MF_Pyruvate_Qu_33,Pyruvate,Quantum,22.79,2.25,Pyruvate metabolism
+MF_Pyruvate_Qu_34,Pyruvate,Quantum,20.917,2.247,Pyruvate metabolism
+MF_Pyruvate_Qu_35,Pyruvate,Quantum,21.301,2.251,Pyruvate metabolism
+MF_Pyruvate_Qu_36,Pyruvate,Quantum,23.779,2.195,Pyruvate metabolism

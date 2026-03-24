@@ -1,0 +1,361 @@
+record_id,month_index,cost_category,strain_type,unit_cost_usd_per_kg_co2,sensitivity_coefficient,reported_cost_ratio
+EC_Ene_Wi_01,1,Energy consumption costs,Wild type,0.7125,1.32,54.00%
+EC_Ene_Wi_02,2,Energy consumption costs,Wild type,0.84,1.32,54.00%
+EC_Ene_Wi_03,3,Energy consumption costs,Wild type,0.8733,1.32,54.00%
+EC_Ene_Wi_04,4,Energy consumption costs,Wild type,0.8071,1.32,54.00%
+EC_Ene_Wi_05,5,Energy consumption costs,Wild type,0.856,1.32,54.00%
+EC_Ene_Wi_06,6,Energy consumption costs,Wild type,0.8496,1.32,54.00%
+EC_Ene_Wi_07,7,Energy consumption costs,Wild type,0.7798,1.32,54.00%
+EC_Ene_Wi_08,8,Energy consumption costs,Wild type,0.7886,1.32,54.00%
+EC_Ene_Wi_09,9,Energy consumption costs,Wild type,0.8369,1.32,54.00%
+EC_Ene_Wi_10,10,Energy consumption costs,Wild type,0.8761,1.32,54.00%
+EC_Ene_Wi_11,11,Energy consumption costs,Wild type,0.7486,1.32,54.00%
+EC_Ene_Wi_12,12,Energy consumption costs,Wild type,0.8637,1.32,54.00%
+EC_Ene_Wi_13,13,Energy consumption costs,Wild type,0.8063,1.32,54.00%
+EC_Ene_Wi_14,14,Energy consumption costs,Wild type,0.8597,1.32,54.00%
+EC_Ene_Wi_15,15,Energy consumption costs,Wild type,0.791,1.32,54.00%
+EC_Ene_Wi_16,16,Energy consumption costs,Wild type,0.762,1.32,54.00%
+EC_Ene_Wi_17,17,Energy consumption costs,Wild type,0.846,1.32,54.00%
+EC_Ene_Wi_18,18,Energy consumption costs,Wild type,0.799,1.32,54.00%
+EC_Ene_Wi_19,19,Energy consumption costs,Wild type,0.8365,1.32,54.00%
+EC_Ene_Wi_20,20,Energy consumption costs,Wild type,0.831,1.32,54.00%
+EC_Ene_Wi_21,21,Energy consumption costs,Wild type,0.8135,1.32,54.00%
+EC_Ene_Wi_22,22,Energy consumption costs,Wild type,0.8211,1.32,54.00%
+EC_Ene_Wi_23,23,Energy consumption costs,Wild type,0.8114,1.32,54.00%
+EC_Ene_Wi_24,24,Energy consumption costs,Wild type,0.8703,1.32,54.00%
+EC_Ene_Cl_01,1,Energy consumption costs,Classic modified strain,0.6373,1.32,54.00%
+EC_Ene_Cl_02,2,Energy consumption costs,Classic modified strain,0.6151,1.32,54.00%
+EC_Ene_Cl_03,3,Energy consumption costs,Classic modified strain,0.6018,1.32,54.00%
+EC_Ene_Cl_04,4,Energy consumption costs,Classic modified strain,0.7067,1.32,54.00%
+EC_Ene_Cl_05,5,Energy consumption costs,Classic modified strain,0.6627,1.32,54.00%
+EC_Ene_Cl_06,6,Energy consumption costs,Classic modified strain,0.6762,1.32,54.00%
+EC_Ene_Cl_07,7,Energy consumption costs,Classic modified strain,0.6885,1.32,54.00%
+EC_Ene_Cl_08,8,Energy consumption costs,Classic modified strain,0.5762,1.32,54.00%
+EC_Ene_Cl_09,9,Energy consumption costs,Classic modified strain,0.623,1.32,54.00%
+EC_Ene_Cl_10,10,Energy consumption costs,Classic modified strain,0.7097,1.32,54.00%
+EC_Ene_Cl_11,11,Energy consumption costs,Classic modified strain,0.7236,1.32,54.00%
+EC_Ene_Cl_12,12,Energy consumption costs,Classic modified strain,0.6554,1.32,54.00%
+EC_Ene_Cl_13,13,Energy consumption costs,Classic modified strain,0.6587,1.32,54.00%
+EC_Ene_Cl_14,14,Energy consumption costs,Classic modified strain,0.6249,1.32,54.00%
+EC_Ene_Cl_15,15,Energy consumption costs,Classic modified strain,0.6175,1.32,54.00%
+EC_Ene_Cl_16,16,Energy consumption costs,Classic modified strain,0.6048,1.32,54.00%
+EC_Ene_Cl_17,17,Energy consumption costs,Classic modified strain,0.6825,1.32,54.00%
+EC_Ene_Cl_18,18,Energy consumption costs,Classic modified strain,0.5863,1.32,54.00%
+EC_Ene_Cl_19,19,Energy consumption costs,Classic modified strain,0.715,1.32,54.00%
+EC_Ene_Cl_20,20,Energy consumption costs,Classic modified strain,0.661,1.32,54.00%
+EC_Ene_Cl_21,21,Energy consumption costs,Classic modified strain,0.7109,1.32,54.00%
+EC_Ene_Cl_22,22,Energy consumption costs,Classic modified strain,0.6417,1.32,54.00%
+EC_Ene_Cl_23,23,Energy consumption costs,Classic modified strain,0.5562,1.32,54.00%
+EC_Ene_Cl_24,24,Energy consumption costs,Classic modified strain,0.6645,1.32,54.00%
+EC_Ene_Qu_01,1,Energy consumption costs,Quantum Optimized Strain,0.4901,1.32,54.00%
+EC_Ene_Qu_02,2,Energy consumption costs,Quantum Optimized Strain,0.445,1.32,54.00%
+EC_Ene_Qu_03,3,Energy consumption costs,Quantum Optimized Strain,0.4727,1.32,54.00%
+EC_Ene_Qu_04,4,Energy consumption costs,Quantum Optimized Strain,0.5004,1.32,54.00%
+EC_Ene_Qu_05,5,Energy consumption costs,Quantum Optimized Strain,0.5126,1.32,54.00%
+EC_Ene_Qu_06,6,Energy consumption costs,Quantum Optimized Strain,0.457,1.32,54.00%
+EC_Ene_Qu_07,7,Energy consumption costs,Quantum Optimized Strain,0.4863,1.32,54.00%
+EC_Ene_Qu_08,8,Energy consumption costs,Quantum Optimized Strain,0.4775,1.32,54.00%
+EC_Ene_Qu_09,9,Energy consumption costs,Quantum Optimized Strain,0.461,1.32,54.00%
+EC_Ene_Qu_10,10,Energy consumption costs,Quantum Optimized Strain,0.4813,1.32,54.00%
+EC_Ene_Qu_11,11,Energy consumption costs,Quantum Optimized Strain,0.4777,1.32,54.00%
+EC_Ene_Qu_12,12,Energy consumption costs,Quantum Optimized Strain,0.5078,1.32,54.00%
+EC_Ene_Qu_13,13,Energy consumption costs,Quantum Optimized Strain,0.4971,1.32,54.00%
+EC_Ene_Qu_14,14,Energy consumption costs,Quantum Optimized Strain,0.4433,1.32,54.00%
+EC_Ene_Qu_15,15,Energy consumption costs,Quantum Optimized Strain,0.4662,1.32,54.00%
+EC_Ene_Qu_16,16,Energy consumption costs,Quantum Optimized Strain,0.4895,1.32,54.00%
+EC_Ene_Qu_17,17,Energy consumption costs,Quantum Optimized Strain,0.4285,1.32,54.00%
+EC_Ene_Qu_18,18,Energy consumption costs,Quantum Optimized Strain,0.4515,1.32,54.00%
+EC_Ene_Qu_19,19,Energy consumption costs,Quantum Optimized Strain,0.459,1.32,54.00%
+EC_Ene_Qu_20,20,Energy consumption costs,Quantum Optimized Strain,0.4482,1.32,54.00%
+EC_Ene_Qu_21,21,Energy consumption costs,Quantum Optimized Strain,0.4312,1.32,54.00%
+EC_Ene_Qu_22,22,Energy consumption costs,Quantum Optimized Strain,0.4533,1.32,54.00%
+EC_Ene_Qu_23,23,Energy consumption costs,Quantum Optimized Strain,0.4782,1.32,54.00%
+EC_Ene_Qu_24,24,Energy consumption costs,Quantum Optimized Strain,0.4644,1.32,54.00%
+EC_Cul_Wi_01,1,Culture medium cost,Wild type,0.5602,0.95,33.70%
+EC_Cul_Wi_02,2,Culture medium cost,Wild type,0.5339,0.95,33.70%
+EC_Cul_Wi_03,3,Culture medium cost,Wild type,0.5384,0.95,33.70%
+EC_Cul_Wi_04,4,Culture medium cost,Wild type,0.6312,0.95,33.70%
+EC_Cul_Wi_05,5,Culture medium cost,Wild type,0.4754,0.95,33.70%
+EC_Cul_Wi_06,6,Culture medium cost,Wild type,0.5975,0.95,33.70%
+EC_Cul_Wi_07,7,Culture medium cost,Wild type,0.5569,0.95,33.70%
+EC_Cul_Wi_08,8,Culture medium cost,Wild type,0.5748,0.95,33.70%
+EC_Cul_Wi_09,9,Culture medium cost,Wild type,0.7065,0.95,33.70%
+EC_Cul_Wi_10,10,Culture medium cost,Wild type,0.5711,0.95,33.70%
+EC_Cul_Wi_11,11,Culture medium cost,Wild type,0.5586,0.95,33.70%
+EC_Cul_Wi_12,12,Culture medium cost,Wild type,0.5685,0.95,33.70%
+EC_Cul_Wi_13,13,Culture medium cost,Wild type,0.572,0.95,33.70%
+EC_Cul_Wi_14,14,Culture medium cost,Wild type,0.6196,0.95,33.70%
+EC_Cul_Wi_15,15,Culture medium cost,Wild type,0.5752,0.95,33.70%
+EC_Cul_Wi_16,16,Culture medium cost,Wild type,0.5686,0.95,33.70%
+EC_Cul_Wi_17,17,Culture medium cost,Wild type,0.5176,0.95,33.70%
+EC_Cul_Wi_18,18,Culture medium cost,Wild type,0.5217,0.95,33.70%
+EC_Cul_Wi_19,19,Culture medium cost,Wild type,0.6208,0.95,33.70%
+EC_Cul_Wi_20,20,Culture medium cost,Wild type,0.6093,0.95,33.70%
+EC_Cul_Wi_21,21,Culture medium cost,Wild type,0.5906,0.95,33.70%
+EC_Cul_Wi_22,22,Culture medium cost,Wild type,0.6033,0.95,33.70%
+EC_Cul_Wi_23,23,Culture medium cost,Wild type,0.6864,0.95,33.70%
+EC_Cul_Wi_24,24,Culture medium cost,Wild type,0.5617,0.95,33.70%
+EC_Cul_Cl_01,1,Culture medium cost,Classic modified strain,0.4608,0.95,33.70%
+EC_Cul_Cl_02,2,Culture medium cost,Classic modified strain,0.5629,0.95,33.70%
+EC_Cul_Cl_03,3,Culture medium cost,Classic modified strain,0.5603,0.95,33.70%
+EC_Cul_Cl_04,4,Culture medium cost,Classic modified strain,0.548,0.95,33.70%
+EC_Cul_Cl_05,5,Culture medium cost,Classic modified strain,0.4172,0.95,33.70%
+EC_Cul_Cl_06,6,Culture medium cost,Classic modified strain,0.4571,0.95,33.70%
+EC_Cul_Cl_07,7,Culture medium cost,Classic modified strain,0.4982,0.95,33.70%
+EC_Cul_Cl_08,8,Culture medium cost,Classic modified strain,0.5072,0.95,33.70%
+EC_Cul_Cl_09,9,Culture medium cost,Classic modified strain,0.4772,0.95,33.70%
+EC_Cul_Cl_10,10,Culture medium cost,Classic modified strain,0.4053,0.95,33.70%
+EC_Cul_Cl_11,11,Culture medium cost,Classic modified strain,0.4874,0.95,33.70%
+EC_Cul_Cl_12,12,Culture medium cost,Classic modified strain,0.4887,0.95,33.70%
+EC_Cul_Cl_13,13,Culture medium cost,Classic modified strain,0.4854,0.95,33.70%
+EC_Cul_Cl_14,14,Culture medium cost,Classic modified strain,0.552,0.95,33.70%
+EC_Cul_Cl_15,15,Culture medium cost,Classic modified strain,0.4584,0.95,33.70%
+EC_Cul_Cl_16,16,Culture medium cost,Classic modified strain,0.5029,0.95,33.70%
+EC_Cul_Cl_17,17,Culture medium cost,Classic modified strain,0.5039,0.95,33.70%
+EC_Cul_Cl_18,18,Culture medium cost,Classic modified strain,0.4917,0.95,33.70%
+EC_Cul_Cl_19,19,Culture medium cost,Classic modified strain,0.5398,0.95,33.70%
+EC_Cul_Cl_20,20,Culture medium cost,Classic modified strain,0.4669,0.95,33.70%
+EC_Cul_Cl_21,21,Culture medium cost,Classic modified strain,0.4563,0.95,33.70%
+EC_Cul_Cl_22,22,Culture medium cost,Classic modified strain,0.5203,0.95,33.70%
+EC_Cul_Cl_23,23,Culture medium cost,Classic modified strain,0.4579,0.95,33.70%
+EC_Cul_Cl_24,24,Culture medium cost,Classic modified strain,0.4543,0.95,33.70%
+EC_Cul_Qu_01,1,Culture medium cost,Quantum Optimized Strain,0.3298,0.95,33.70%
+EC_Cul_Qu_02,2,Culture medium cost,Quantum Optimized Strain,0.3516,0.95,33.70%
+EC_Cul_Qu_03,3,Culture medium cost,Quantum Optimized Strain,0.3498,0.95,33.70%
+EC_Cul_Qu_04,4,Culture medium cost,Quantum Optimized Strain,0.3458,0.95,33.70%
+EC_Cul_Qu_05,5,Culture medium cost,Quantum Optimized Strain,0.3309,0.95,33.70%
+EC_Cul_Qu_06,6,Culture medium cost,Quantum Optimized Strain,0.3631,0.95,33.70%
+EC_Cul_Qu_07,7,Culture medium cost,Quantum Optimized Strain,0.3598,0.95,33.70%
+EC_Cul_Qu_08,8,Culture medium cost,Quantum Optimized Strain,0.3508,0.95,33.70%
+EC_Cul_Qu_09,9,Culture medium cost,Quantum Optimized Strain,0.4009,0.95,33.70%
+EC_Cul_Qu_10,10,Culture medium cost,Quantum Optimized Strain,0.3697,0.95,33.70%
+EC_Cul_Qu_11,11,Culture medium cost,Quantum Optimized Strain,0.3353,0.95,33.70%
+EC_Cul_Qu_12,12,Culture medium cost,Quantum Optimized Strain,0.3356,0.95,33.70%
+EC_Cul_Qu_13,13,Culture medium cost,Quantum Optimized Strain,0.3516,0.95,33.70%
+EC_Cul_Qu_14,14,Culture medium cost,Quantum Optimized Strain,0.3357,0.95,33.70%
+EC_Cul_Qu_15,15,Culture medium cost,Quantum Optimized Strain,0.3459,0.95,33.70%
+EC_Cul_Qu_16,16,Culture medium cost,Quantum Optimized Strain,0.3602,0.95,33.70%
+EC_Cul_Qu_17,17,Culture medium cost,Quantum Optimized Strain,0.3332,0.95,33.70%
+EC_Cul_Qu_18,18,Culture medium cost,Quantum Optimized Strain,0.3506,0.95,33.70%
+EC_Cul_Qu_19,19,Culture medium cost,Quantum Optimized Strain,0.3728,0.95,33.70%
+EC_Cul_Qu_20,20,Culture medium cost,Quantum Optimized Strain,0.3073,0.95,33.70%
+EC_Cul_Qu_21,21,Culture medium cost,Quantum Optimized Strain,0.3672,0.95,33.70%
+EC_Cul_Qu_22,22,Culture medium cost,Quantum Optimized Strain,0.3563,0.95,33.70%
+EC_Cul_Qu_23,23,Culture medium cost,Quantum Optimized Strain,0.3556,0.95,33.70%
+EC_Cul_Qu_24,24,Culture medium cost,Quantum Optimized Strain,0.3405,0.95,33.70%
+EC_Man_Wi_01,1,Manual maintenance costs,Wild type,0.2266,0.62,8.60%
+EC_Man_Wi_02,2,Manual maintenance costs,Wild type,0.242,0.62,8.60%
+EC_Man_Wi_03,3,Manual maintenance costs,Wild type,0.2253,0.62,8.60%
+EC_Man_Wi_04,4,Manual maintenance costs,Wild type,0.2441,0.62,8.60%
+EC_Man_Wi_05,5,Manual maintenance costs,Wild type,0.2401,0.62,8.60%
+EC_Man_Wi_06,6,Manual maintenance costs,Wild type,0.1896,0.62,8.60%
+EC_Man_Wi_07,7,Manual maintenance costs,Wild type,0.2153,0.62,8.60%
+EC_Man_Wi_08,8,Manual maintenance costs,Wild type,0.2321,0.62,8.60%
+EC_Man_Wi_09,9,Manual maintenance costs,Wild type,0.2177,0.62,8.60%
+EC_Man_Wi_10,10,Manual maintenance costs,Wild type,0.2253,0.62,8.60%
+EC_Man_Wi_11,11,Manual maintenance costs,Wild type,0.2179,0.62,8.60%
+EC_Man_Wi_12,12,Manual maintenance costs,Wild type,0.2331,0.62,8.60%
+EC_Man_Wi_13,13,Manual maintenance costs,Wild type,0.25,0.62,8.60%
+EC_Man_Wi_14,14,Manual maintenance costs,Wild type,0.2294,0.62,8.60%
+EC_Man_Wi_15,15,Manual maintenance costs,Wild type,0.2171,0.62,8.60%
+EC_Man_Wi_16,16,Manual maintenance costs,Wild type,0.2227,0.62,8.60%
+EC_Man_Wi_17,17,Manual maintenance costs,Wild type,0.2243,0.62,8.60%
+EC_Man_Wi_18,18,Manual maintenance costs,Wild type,0.2546,0.62,8.60%
+EC_Man_Wi_19,19,Manual maintenance costs,Wild type,0.2395,0.62,8.60%
+EC_Man_Wi_20,20,Manual maintenance costs,Wild type,0.2253,0.62,8.60%
+EC_Man_Wi_21,21,Manual maintenance costs,Wild type,0.2375,0.62,8.60%
+EC_Man_Wi_22,22,Manual maintenance costs,Wild type,0.2324,0.62,8.60%
+EC_Man_Wi_23,23,Manual maintenance costs,Wild type,0.225,0.62,8.60%
+EC_Man_Wi_24,24,Manual maintenance costs,Wild type,0.2529,0.62,8.60%
+EC_Man_Cl_01,1,Manual maintenance costs,Classic modified strain,0.1943,0.62,8.60%
+EC_Man_Cl_02,2,Manual maintenance costs,Classic modified strain,0.2033,0.62,8.60%
+EC_Man_Cl_03,3,Manual maintenance costs,Classic modified strain,0.1785,0.62,8.60%
+EC_Man_Cl_04,4,Manual maintenance costs,Classic modified strain,0.1558,0.62,8.60%
+EC_Man_Cl_05,5,Manual maintenance costs,Classic modified strain,0.1948,0.62,8.60%
+EC_Man_Cl_06,6,Manual maintenance costs,Classic modified strain,0.2092,0.62,8.60%
+EC_Man_Cl_07,7,Manual maintenance costs,Classic modified strain,0.1578,0.62,8.60%
+EC_Man_Cl_08,8,Manual maintenance costs,Classic modified strain,0.1657,0.62,8.60%
+EC_Man_Cl_09,9,Manual maintenance costs,Classic modified strain,0.1702,0.62,8.60%
+EC_Man_Cl_10,10,Manual maintenance costs,Classic modified strain,0.1864,0.62,8.60%
+EC_Man_Cl_11,11,Manual maintenance costs,Classic modified strain,0.1748,0.62,8.60%
+EC_Man_Cl_12,12,Manual maintenance costs,Classic modified strain,0.1753,0.62,8.60%
+EC_Man_Cl_13,13,Manual maintenance costs,Classic modified strain,0.2068,0.62,8.60%
+EC_Man_Cl_14,14,Manual maintenance costs,Classic modified strain,0.1833,0.62,8.60%
+EC_Man_Cl_15,15,Manual maintenance costs,Classic modified strain,0.1639,0.62,8.60%
+EC_Man_Cl_16,16,Manual maintenance costs,Classic modified strain,0.1757,0.62,8.60%
+EC_Man_Cl_17,17,Manual maintenance costs,Classic modified strain,0.1806,0.62,8.60%
+EC_Man_Cl_18,18,Manual maintenance costs,Classic modified strain,0.1705,0.62,8.60%
+EC_Man_Cl_19,19,Manual maintenance costs,Classic modified strain,0.1848,0.62,8.60%
+EC_Man_Cl_20,20,Manual maintenance costs,Classic modified strain,0.1725,0.62,8.60%
+EC_Man_Cl_21,21,Manual maintenance costs,Classic modified strain,0.1892,0.62,8.60%
+EC_Man_Cl_22,22,Manual maintenance costs,Classic modified strain,0.1865,0.62,8.60%
+EC_Man_Cl_23,23,Manual maintenance costs,Classic modified strain,0.1713,0.62,8.60%
+EC_Man_Cl_24,24,Manual maintenance costs,Classic modified strain,0.1689,0.62,8.60%
+EC_Man_Qu_01,1,Manual maintenance costs,Quantum Optimized Strain,0.1138,0.62,8.60%
+EC_Man_Qu_02,2,Manual maintenance costs,Quantum Optimized Strain,0.1132,0.62,8.60%
+EC_Man_Qu_03,3,Manual maintenance costs,Quantum Optimized Strain,0.1218,0.62,8.60%
+EC_Man_Qu_04,4,Manual maintenance costs,Quantum Optimized Strain,0.1225,0.62,8.60%
+EC_Man_Qu_05,5,Manual maintenance costs,Quantum Optimized Strain,0.1244,0.62,8.60%
+EC_Man_Qu_06,6,Manual maintenance costs,Quantum Optimized Strain,0.1176,0.62,8.60%
+EC_Man_Qu_07,7,Manual maintenance costs,Quantum Optimized Strain,0.1163,0.62,8.60%
+EC_Man_Qu_08,8,Manual maintenance costs,Quantum Optimized Strain,0.13,0.62,8.60%
+EC_Man_Qu_09,9,Manual maintenance costs,Quantum Optimized Strain,0.1212,0.62,8.60%
+EC_Man_Qu_10,10,Manual maintenance costs,Quantum Optimized Strain,0.1293,0.62,8.60%
+EC_Man_Qu_11,11,Manual maintenance costs,Quantum Optimized Strain,0.1229,0.62,8.60%
+EC_Man_Qu_12,12,Manual maintenance costs,Quantum Optimized Strain,0.1138,0.62,8.60%
+EC_Man_Qu_13,13,Manual maintenance costs,Quantum Optimized Strain,0.1183,0.62,8.60%
+EC_Man_Qu_14,14,Manual maintenance costs,Quantum Optimized Strain,0.1271,0.62,8.60%
+EC_Man_Qu_15,15,Manual maintenance costs,Quantum Optimized Strain,0.1195,0.62,8.60%
+EC_Man_Qu_16,16,Manual maintenance costs,Quantum Optimized Strain,0.1107,0.62,8.60%
+EC_Man_Qu_17,17,Manual maintenance costs,Quantum Optimized Strain,0.1134,0.62,8.60%
+EC_Man_Qu_18,18,Manual maintenance costs,Quantum Optimized Strain,0.1169,0.62,8.60%
+EC_Man_Qu_19,19,Manual maintenance costs,Quantum Optimized Strain,0.1267,0.62,8.60%
+EC_Man_Qu_20,20,Manual maintenance costs,Quantum Optimized Strain,0.1167,0.62,8.60%
+EC_Man_Qu_21,21,Manual maintenance costs,Quantum Optimized Strain,0.1196,0.62,8.60%
+EC_Man_Qu_22,22,Manual maintenance costs,Quantum Optimized Strain,0.1146,0.62,8.60%
+EC_Man_Qu_23,23,Manual maintenance costs,Quantum Optimized Strain,0.1129,0.62,8.60%
+EC_Man_Qu_24,24,Manual maintenance costs,Quantum Optimized Strain,0.1368,0.62,8.60%
+EC_Equ_Wi_01,1,Equipment depreciation cost,Wild type,0.1526,0.41,3.70%
+EC_Equ_Wi_02,2,Equipment depreciation cost,Wild type,0.1606,0.41,3.70%
+EC_Equ_Wi_03,3,Equipment depreciation cost,Wild type,0.1638,0.41,3.70%
+EC_Equ_Wi_04,4,Equipment depreciation cost,Wild type,0.1494,0.41,3.70%
+EC_Equ_Wi_05,5,Equipment depreciation cost,Wild type,0.1472,0.41,3.70%
+EC_Equ_Wi_06,6,Equipment depreciation cost,Wild type,0.1502,0.41,3.70%
+EC_Equ_Wi_07,7,Equipment depreciation cost,Wild type,0.1591,0.41,3.70%
+EC_Equ_Wi_08,8,Equipment depreciation cost,Wild type,0.1423,0.41,3.70%
+EC_Equ_Wi_09,9,Equipment depreciation cost,Wild type,0.1537,0.41,3.70%
+EC_Equ_Wi_10,10,Equipment depreciation cost,Wild type,0.1423,0.41,3.70%
+EC_Equ_Wi_11,11,Equipment depreciation cost,Wild type,0.1725,0.41,3.70%
+EC_Equ_Wi_12,12,Equipment depreciation cost,Wild type,0.1547,0.41,3.70%
+EC_Equ_Wi_13,13,Equipment depreciation cost,Wild type,0.1515,0.41,3.70%
+EC_Equ_Wi_14,14,Equipment depreciation cost,Wild type,0.1331,0.41,3.70%
+EC_Equ_Wi_15,15,Equipment depreciation cost,Wild type,0.151,0.41,3.70%
+EC_Equ_Wi_16,16,Equipment depreciation cost,Wild type,0.1381,0.41,3.70%
+EC_Equ_Wi_17,17,Equipment depreciation cost,Wild type,0.1224,0.41,3.70%
+EC_Equ_Wi_18,18,Equipment depreciation cost,Wild type,0.1389,0.41,3.70%
+EC_Equ_Wi_19,19,Equipment depreciation cost,Wild type,0.1732,0.41,3.70%
+EC_Equ_Wi_20,20,Equipment depreciation cost,Wild type,0.1594,0.41,3.70%
+EC_Equ_Wi_21,21,Equipment depreciation cost,Wild type,0.161,0.41,3.70%
+EC_Equ_Wi_22,22,Equipment depreciation cost,Wild type,0.1343,0.41,3.70%
+EC_Equ_Wi_23,23,Equipment depreciation cost,Wild type,0.1413,0.41,3.70%
+EC_Equ_Wi_24,24,Equipment depreciation cost,Wild type,0.1472,0.41,3.70%
+EC_Equ_Cl_01,1,Equipment depreciation cost,Classic modified strain,0.1351,0.41,3.70%
+EC_Equ_Cl_02,2,Equipment depreciation cost,Classic modified strain,0.1482,0.41,3.70%
+EC_Equ_Cl_03,3,Equipment depreciation cost,Classic modified strain,0.1276,0.41,3.70%
+EC_Equ_Cl_04,4,Equipment depreciation cost,Classic modified strain,0.1265,0.41,3.70%
+EC_Equ_Cl_05,5,Equipment depreciation cost,Classic modified strain,0.1233,0.41,3.70%
+EC_Equ_Cl_06,6,Equipment depreciation cost,Classic modified strain,0.1381,0.41,3.70%
+EC_Equ_Cl_07,7,Equipment depreciation cost,Classic modified strain,0.1277,0.41,3.70%
+EC_Equ_Cl_08,8,Equipment depreciation cost,Classic modified strain,0.1285,0.41,3.70%
+EC_Equ_Cl_09,9,Equipment depreciation cost,Classic modified strain,0.1319,0.41,3.70%
+EC_Equ_Cl_10,10,Equipment depreciation cost,Classic modified strain,0.1477,0.41,3.70%
+EC_Equ_Cl_11,11,Equipment depreciation cost,Classic modified strain,0.124,0.41,3.70%
+EC_Equ_Cl_12,12,Equipment depreciation cost,Classic modified strain,0.1163,0.41,3.70%
+EC_Equ_Cl_13,13,Equipment depreciation cost,Classic modified strain,0.1317,0.41,3.70%
+EC_Equ_Cl_14,14,Equipment depreciation cost,Classic modified strain,0.1384,0.41,3.70%
+EC_Equ_Cl_15,15,Equipment depreciation cost,Classic modified strain,0.1359,0.41,3.70%
+EC_Equ_Cl_16,16,Equipment depreciation cost,Classic modified strain,0.1095,0.41,3.70%
+EC_Equ_Cl_17,17,Equipment depreciation cost,Classic modified strain,0.135,0.41,3.70%
+EC_Equ_Cl_18,18,Equipment depreciation cost,Classic modified strain,0.1291,0.41,3.70%
+EC_Equ_Cl_19,19,Equipment depreciation cost,Classic modified strain,0.1112,0.41,3.70%
+EC_Equ_Cl_20,20,Equipment depreciation cost,Classic modified strain,0.1365,0.41,3.70%
+EC_Equ_Cl_21,21,Equipment depreciation cost,Classic modified strain,0.14,0.41,3.70%
+EC_Equ_Cl_22,22,Equipment depreciation cost,Classic modified strain,0.1272,0.41,3.70%
+EC_Equ_Cl_23,23,Equipment depreciation cost,Classic modified strain,0.1188,0.41,3.70%
+EC_Equ_Cl_24,24,Equipment depreciation cost,Classic modified strain,0.1316,0.41,3.70%
+EC_Equ_Qu_01,1,Equipment depreciation cost,Quantum Optimized Strain,0.0882,0.41,3.70%
+EC_Equ_Qu_02,2,Equipment depreciation cost,Quantum Optimized Strain,0.0977,0.41,3.70%
+EC_Equ_Qu_03,3,Equipment depreciation cost,Quantum Optimized Strain,0.0916,0.41,3.70%
+EC_Equ_Qu_04,4,Equipment depreciation cost,Quantum Optimized Strain,0.0741,0.41,3.70%
+EC_Equ_Qu_05,5,Equipment depreciation cost,Quantum Optimized Strain,0.103,0.41,3.70%
+EC_Equ_Qu_06,6,Equipment depreciation cost,Quantum Optimized Strain,0.0877,0.41,3.70%
+EC_Equ_Qu_07,7,Equipment depreciation cost,Quantum Optimized Strain,0.0763,0.41,3.70%
+EC_Equ_Qu_08,8,Equipment depreciation cost,Quantum Optimized Strain,0.0917,0.41,3.70%
+EC_Equ_Qu_09,9,Equipment depreciation cost,Quantum Optimized Strain,0.0878,0.41,3.70%
+EC_Equ_Qu_10,10,Equipment depreciation cost,Quantum Optimized Strain,0.0917,0.41,3.70%
+EC_Equ_Qu_11,11,Equipment depreciation cost,Quantum Optimized Strain,0.0982,0.41,3.70%
+EC_Equ_Qu_12,12,Equipment depreciation cost,Quantum Optimized Strain,0.0877,0.41,3.70%
+EC_Equ_Qu_13,13,Equipment depreciation cost,Quantum Optimized Strain,0.0879,0.41,3.70%
+EC_Equ_Qu_14,14,Equipment depreciation cost,Quantum Optimized Strain,0.0923,0.41,3.70%
+EC_Equ_Qu_15,15,Equipment depreciation cost,Quantum Optimized Strain,0.0901,0.41,3.70%
+EC_Equ_Qu_16,16,Equipment depreciation cost,Quantum Optimized Strain,0.11,0.41,3.70%
+EC_Equ_Qu_17,17,Equipment depreciation cost,Quantum Optimized Strain,0.104,0.41,3.70%
+EC_Equ_Qu_18,18,Equipment depreciation cost,Quantum Optimized Strain,0.0833,0.41,3.70%
+EC_Equ_Qu_19,19,Equipment depreciation cost,Quantum Optimized Strain,0.0911,0.41,3.70%
+EC_Equ_Qu_20,20,Equipment depreciation cost,Quantum Optimized Strain,0.0901,0.41,3.70%
+EC_Equ_Qu_21,21,Equipment depreciation cost,Quantum Optimized Strain,0.0808,0.41,3.70%
+EC_Equ_Qu_22,22,Equipment depreciation cost,Quantum Optimized Strain,0.0753,0.41,3.70%
+EC_Equ_Qu_23,23,Equipment depreciation cost,Quantum Optimized Strain,0.0966,0.41,3.70%
+EC_Equ_Qu_24,24,Equipment depreciation cost,Quantum Optimized Strain,0.0828,0.41,3.70%
+EC_Add_Wi_01,1,Additional costs of carbon taxes,Wild type,0.1213,1.05,-
+EC_Add_Wi_02,2,Additional costs of carbon taxes,Wild type,0.1176,1.05,-
+EC_Add_Wi_03,3,Additional costs of carbon taxes,Wild type,0.1311,1.05,-
+EC_Add_Wi_04,4,Additional costs of carbon taxes,Wild type,0.1147,1.05,-
+EC_Add_Wi_05,5,Additional costs of carbon taxes,Wild type,0.133,1.05,-
+EC_Add_Wi_06,6,Additional costs of carbon taxes,Wild type,0.1086,1.05,-
+EC_Add_Wi_07,7,Additional costs of carbon taxes,Wild type,0.1198,1.05,-
+EC_Add_Wi_08,8,Additional costs of carbon taxes,Wild type,0.1257,1.05,-
+EC_Add_Wi_09,9,Additional costs of carbon taxes,Wild type,0.1179,1.05,-
+EC_Add_Wi_10,10,Additional costs of carbon taxes,Wild type,0.1275,1.05,-
+EC_Add_Wi_11,11,Additional costs of carbon taxes,Wild type,0.123,1.05,-
+EC_Add_Wi_12,12,Additional costs of carbon taxes,Wild type,0.1163,1.05,-
+EC_Add_Wi_13,13,Additional costs of carbon taxes,Wild type,0.1066,1.05,-
+EC_Add_Wi_14,14,Additional costs of carbon taxes,Wild type,0.1221,1.05,-
+EC_Add_Wi_15,15,Additional costs of carbon taxes,Wild type,0.1128,1.05,-
+EC_Add_Wi_16,16,Additional costs of carbon taxes,Wild type,0.1213,1.05,-
+EC_Add_Wi_17,17,Additional costs of carbon taxes,Wild type,0.1305,1.05,-
+EC_Add_Wi_18,18,Additional costs of carbon taxes,Wild type,0.1391,1.05,-
+EC_Add_Wi_19,19,Additional costs of carbon taxes,Wild type,0.1148,1.05,-
+EC_Add_Wi_20,20,Additional costs of carbon taxes,Wild type,0.1169,1.05,-
+EC_Add_Wi_21,21,Additional costs of carbon taxes,Wild type,0.1315,1.05,-
+EC_Add_Wi_22,22,Additional costs of carbon taxes,Wild type,0.1068,1.05,-
+EC_Add_Wi_23,23,Additional costs of carbon taxes,Wild type,0.0945,1.05,-
+EC_Add_Wi_24,24,Additional costs of carbon taxes,Wild type,0.1266,1.05,-
+EC_Add_Cl_01,1,Additional costs of carbon taxes,Classic modified strain,0.0706,1.05,-
+EC_Add_Cl_02,2,Additional costs of carbon taxes,Classic modified strain,0.0774,1.05,-
+EC_Add_Cl_03,3,Additional costs of carbon taxes,Classic modified strain,0.091,1.05,-
+EC_Add_Cl_04,4,Additional costs of carbon taxes,Classic modified strain,0.0862,1.05,-
+EC_Add_Cl_05,5,Additional costs of carbon taxes,Classic modified strain,0.0819,1.05,-
+EC_Add_Cl_06,6,Additional costs of carbon taxes,Classic modified strain,0.0685,1.05,-
+EC_Add_Cl_07,7,Additional costs of carbon taxes,Classic modified strain,0.0747,1.05,-
+EC_Add_Cl_08,8,Additional costs of carbon taxes,Classic modified strain,0.0824,1.05,-
+EC_Add_Cl_09,9,Additional costs of carbon taxes,Classic modified strain,0.081,1.05,-
+EC_Add_Cl_10,10,Additional costs of carbon taxes,Classic modified strain,0.087,1.05,-
+EC_Add_Cl_11,11,Additional costs of carbon taxes,Classic modified strain,0.0719,1.05,-
+EC_Add_Cl_12,12,Additional costs of carbon taxes,Classic modified strain,0.0876,1.05,-
+EC_Add_Cl_13,13,Additional costs of carbon taxes,Classic modified strain,0.0858,1.05,-
+EC_Add_Cl_14,14,Additional costs of carbon taxes,Classic modified strain,0.063,1.05,-
+EC_Add_Cl_15,15,Additional costs of carbon taxes,Classic modified strain,0.0837,1.05,-
+EC_Add_Cl_16,16,Additional costs of carbon taxes,Classic modified strain,0.0991,1.05,-
+EC_Add_Cl_17,17,Additional costs of carbon taxes,Classic modified strain,0.0805,1.05,-
+EC_Add_Cl_18,18,Additional costs of carbon taxes,Classic modified strain,0.079,1.05,-
+EC_Add_Cl_19,19,Additional costs of carbon taxes,Classic modified strain,0.0886,1.05,-
+EC_Add_Cl_20,20,Additional costs of carbon taxes,Classic modified strain,0.069,1.05,-
+EC_Add_Cl_21,21,Additional costs of carbon taxes,Classic modified strain,0.0629,1.05,-
+EC_Add_Cl_22,22,Additional costs of carbon taxes,Classic modified strain,0.0787,1.05,-
+EC_Add_Cl_23,23,Additional costs of carbon taxes,Classic modified strain,0.0955,1.05,-
+EC_Add_Cl_24,24,Additional costs of carbon taxes,Classic modified strain,0.0739,1.05,-
+EC_Add_Qu_01,1,Additional costs of carbon taxes,Quantum Optimized Strain,0.0245,1.05,-
+EC_Add_Qu_02,2,Additional costs of carbon taxes,Quantum Optimized Strain,0.0334,1.05,-
+EC_Add_Qu_03,3,Additional costs of carbon taxes,Quantum Optimized Strain,0.0556,1.05,-
+EC_Add_Qu_04,4,Additional costs of carbon taxes,Quantum Optimized Strain,0.0327,1.05,-
+EC_Add_Qu_05,5,Additional costs of carbon taxes,Quantum Optimized Strain,0.0319,1.05,-
+EC_Add_Qu_06,6,Additional costs of carbon taxes,Quantum Optimized Strain,0.0316,1.05,-
+EC_Add_Qu_07,7,Additional costs of carbon taxes,Quantum Optimized Strain,0.0306,1.05,-
+EC_Add_Qu_08,8,Additional costs of carbon taxes,Quantum Optimized Strain,0.0491,1.05,-
+EC_Add_Qu_09,9,Additional costs of carbon taxes,Quantum Optimized Strain,0.0467,1.05,-
+EC_Add_Qu_10,10,Additional costs of carbon taxes,Quantum Optimized Strain,0.0442,1.05,-
+EC_Add_Qu_11,11,Additional costs of carbon taxes,Quantum Optimized Strain,0.0285,1.05,-
+EC_Add_Qu_12,12,Additional costs of carbon taxes,Quantum Optimized Strain,0.0629,1.05,-
+EC_Add_Qu_13,13,Additional costs of carbon taxes,Quantum Optimized Strain,0.0258,1.05,-
+EC_Add_Qu_14,14,Additional costs of carbon taxes,Quantum Optimized Strain,0.028,1.05,-
+EC_Add_Qu_15,15,Additional costs of carbon taxes,Quantum Optimized Strain,0.0381,1.05,-
+EC_Add_Qu_16,16,Additional costs of carbon taxes,Quantum Optimized Strain,0.0436,1.05,-
+EC_Add_Qu_17,17,Additional costs of carbon taxes,Quantum Optimized Strain,0.0361,1.05,-
+EC_Add_Qu_18,18,Additional costs of carbon taxes,Quantum Optimized Strain,0.0413,1.05,-
+EC_Add_Qu_19,19,Additional costs of carbon taxes,Quantum Optimized Strain,0.0383,1.05,-
+EC_Add_Qu_20,20,Additional costs of carbon taxes,Quantum Optimized Strain,0.0566,1.05,-
+EC_Add_Qu_21,21,Additional costs of carbon taxes,Quantum Optimized Strain,0.0496,1.05,-
+EC_Add_Qu_22,22,Additional costs of carbon taxes,Quantum Optimized Strain,0.0558,1.05,-
+EC_Add_Qu_23,23,Additional costs of carbon taxes,Quantum Optimized Strain,0.0292,1.05,-
+EC_Add_Qu_24,24,Additional costs of carbon taxes,Quantum Optimized Strain,0.0458,1.05,-
